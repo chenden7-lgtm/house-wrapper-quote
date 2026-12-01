@@ -6401,36 +6401,386 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_18845",
-    "name": "呱樂電驢 - HALOBLK 黑洛 動力盤 ( 一套4個)",
+    "name": "呱樂電驢 - HALOBLK 黑洛節能動力盤 (一套4個)",
     "brand": "QuackEV",
     "storeId": "quackev",
-    "category": "interior",
+    "category": "exterior",
     "fitment": [
       "m3_highland",
       "m3_2021_2023",
       "my_classic",
       "my_juniper"
     ],
-    "price": 6800,
-    "originalPrice": 6800,
-    "partsPrice": 6400,
+    "price": 7800,
+    "originalPrice": 7800,
+    "partsPrice": 7400,
     "installFee": 400,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 6,400",
-    "image": "https://www.workband.com.tw/store_image/quackev/P1177477581059.webp",
-    "description": "HALOBLK 黑洛 動力盤 ( 一套4個)-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOU",
-    "officialUrl": "https://www.quackev.com/products/info.php?id=18845",
+    "priceRange": "NT$ 7,800 ~ NT$ 8,800",
+    "image": "https://img.shoplineapp.com/media/image_clips/6aeebe76f870e4cd78262e0a/original.jpg?1794031222=&owner_id=6ac4782662510e441a62f5d7",
+    "description": "HALOBLK 黑洛節能動力盤（一套4個）：軸心組x4、動力盤面x4、中心軸蓋x4、工具包x1。適用 Tesla Model 3 / Model Y 全車型（Model Y 煥新 Performance 不適用），線上購買不含安裝（安裝費 NT$400 已計入完工價）。",
+    "officialUrl": "https://www.quackev.com/products/halodisc-2",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-18845",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 6800,
-        "partsPrice": 6400,
+        "id": "QK-18845-1",
+        "title": "18吋 / 彩虹之路 / 黑色",
+        "name": "18吋 / 彩虹之路 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
         "installFee": 400,
-        "isPendingConfirm": false,
-        "sku": "QK-18845"
+        "sku": "QK-18845-1"
+      },
+      {
+        "id": "QK-18845-2",
+        "title": "18吋 / 彩虹之路 / 白色",
+        "name": "18吋 / 彩虹之路 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-2"
+      },
+      {
+        "id": "QK-18845-3",
+        "title": "18吋 / 黑洛動力 / 黑色",
+        "name": "18吋 / 黑洛動力 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-3"
+      },
+      {
+        "id": "QK-18845-4",
+        "title": "18吋 / 黑洛動力 / 白色",
+        "name": "18吋 / 黑洛動力 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-4"
+      },
+      {
+        "id": "QK-18845-5",
+        "title": "18吋 / 賽博軌跡 / 黑色",
+        "name": "18吋 / 賽博軌跡 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-5"
+      },
+      {
+        "id": "QK-18845-6",
+        "title": "18吋 / 賽博軌跡 / 白色",
+        "name": "18吋 / 賽博軌跡 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-6"
+      },
+      {
+        "id": "QK-18845-7",
+        "title": "18吋 / 幸運日 / 白色",
+        "name": "18吋 / 幸運日 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-7"
+      },
+      {
+        "id": "QK-18845-8",
+        "title": "18吋 / 超級充電 / 黑色",
+        "name": "18吋 / 超級充電 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-8"
+      },
+      {
+        "id": "QK-18845-9",
+        "title": "18吋 / 黑洛工業 / 黑色",
+        "name": "18吋 / 黑洛工業 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-9"
+      },
+      {
+        "id": "QK-18845-10",
+        "title": "18吋 / 數字系列 / 黑色",
+        "name": "18吋 / 數字系列 / 黑色",
+        "price": 8800,
+        "partsPrice": 8400,
+        "installFee": 400,
+        "sku": "QK-18845-10"
+      },
+      {
+        "id": "QK-18845-11",
+        "title": "19吋 / 彩虹之路 / 黑色",
+        "name": "19吋 / 彩虹之路 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-11"
+      },
+      {
+        "id": "QK-18845-12",
+        "title": "19吋 / 彩虹之路 / 白色",
+        "name": "19吋 / 彩虹之路 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-12"
+      },
+      {
+        "id": "QK-18845-13",
+        "title": "19吋 / 黑洛動力 / 黑色",
+        "name": "19吋 / 黑洛動力 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-13"
+      },
+      {
+        "id": "QK-18845-14",
+        "title": "19吋 / 黑洛動力 / 白色",
+        "name": "19吋 / 黑洛動力 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-14"
+      },
+      {
+        "id": "QK-18845-15",
+        "title": "19吋 / 賽博軌跡 / 黑色",
+        "name": "19吋 / 賽博軌跡 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-15"
+      },
+      {
+        "id": "QK-18845-16",
+        "title": "19吋 / 賽博軌跡 / 白色",
+        "name": "19吋 / 賽博軌跡 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-16"
+      },
+      {
+        "id": "QK-18845-17",
+        "title": "19吋 / 幸運日 / 白色",
+        "name": "19吋 / 幸運日 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-17"
+      },
+      {
+        "id": "QK-18845-18",
+        "title": "19吋 / 超級充電 / 黑色",
+        "name": "19吋 / 超級充電 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-18"
+      },
+      {
+        "id": "QK-18845-19",
+        "title": "19吋 / 黑洛工業 / 黑色",
+        "name": "19吋 / 黑洛工業 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-19"
+      },
+      {
+        "id": "QK-18845-20",
+        "title": "19吋 / 數字系列 / 黑色",
+        "name": "19吋 / 數字系列 / 黑色",
+        "price": 8800,
+        "partsPrice": 8400,
+        "installFee": 400,
+        "sku": "QK-18845-20"
+      },
+      {
+        "id": "QK-18845-21",
+        "title": "20吋 / 彩虹之路 / 黑色",
+        "name": "20吋 / 彩虹之路 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-21"
+      },
+      {
+        "id": "QK-18845-22",
+        "title": "20吋 / 彩虹之路 / 白色",
+        "name": "20吋 / 彩虹之路 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-22"
+      },
+      {
+        "id": "QK-18845-23",
+        "title": "20吋 / 黑洛動力 / 黑色",
+        "name": "20吋 / 黑洛動力 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-23"
+      },
+      {
+        "id": "QK-18845-24",
+        "title": "20吋 / 黑洛動力 / 白色",
+        "name": "20吋 / 黑洛動力 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-24"
+      },
+      {
+        "id": "QK-18845-25",
+        "title": "20吋 / 賽博軌跡 / 黑色",
+        "name": "20吋 / 賽博軌跡 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-25"
+      },
+      {
+        "id": "QK-18845-26",
+        "title": "20吋 / 賽博軌跡 / 白色",
+        "name": "20吋 / 賽博軌跡 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-26"
+      },
+      {
+        "id": "QK-18845-27",
+        "title": "20吋 / 幸運日 / 白色",
+        "name": "20吋 / 幸運日 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-27"
+      },
+      {
+        "id": "QK-18845-28",
+        "title": "20吋 / 超級充電 / 黑色",
+        "name": "20吋 / 超級充電 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-28"
+      },
+      {
+        "id": "QK-18845-29",
+        "title": "20吋 / 黑洛工業 / 黑色",
+        "name": "20吋 / 黑洛工業 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-29"
+      },
+      {
+        "id": "QK-18845-30",
+        "title": "20吋 / 數字系列 / 黑色",
+        "name": "20吋 / 數字系列 / 黑色",
+        "price": 8800,
+        "partsPrice": 8400,
+        "installFee": 400,
+        "sku": "QK-18845-30"
+      },
+      {
+        "id": "QK-18845-31",
+        "title": "21吋 / 彩虹之路 / 黑色",
+        "name": "21吋 / 彩虹之路 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-31"
+      },
+      {
+        "id": "QK-18845-32",
+        "title": "21吋 / 彩虹之路 / 白色",
+        "name": "21吋 / 彩虹之路 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-32"
+      },
+      {
+        "id": "QK-18845-33",
+        "title": "21吋 / 黑洛動力 / 黑色",
+        "name": "21吋 / 黑洛動力 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-33"
+      },
+      {
+        "id": "QK-18845-34",
+        "title": "21吋 / 黑洛動力 / 白色",
+        "name": "21吋 / 黑洛動力 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-34"
+      },
+      {
+        "id": "QK-18845-35",
+        "title": "21吋 / 賽博軌跡 / 黑色",
+        "name": "21吋 / 賽博軌跡 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-35"
+      },
+      {
+        "id": "QK-18845-36",
+        "title": "21吋 / 賽博軌跡 / 白色",
+        "name": "21吋 / 賽博軌跡 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-36"
+      },
+      {
+        "id": "QK-18845-37",
+        "title": "21吋 / 幸運日 / 白色",
+        "name": "21吋 / 幸運日 / 白色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-37"
+      },
+      {
+        "id": "QK-18845-38",
+        "title": "21吋 / 超級充電 / 黑色",
+        "name": "21吋 / 超級充電 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-38"
+      },
+      {
+        "id": "QK-18845-39",
+        "title": "21吋 / 黑洛工業 / 黑色",
+        "name": "21吋 / 黑洛工業 / 黑色",
+        "price": 7800,
+        "partsPrice": 7400,
+        "installFee": 400,
+        "sku": "QK-18845-39"
+      },
+      {
+        "id": "QK-18845-40",
+        "title": "21吋 / 數字系列 / 黑色",
+        "name": "21吋 / 數字系列 / 黑色",
+        "price": 8800,
+        "partsPrice": 8400,
+        "installFee": 400,
+        "sku": "QK-18845-40"
       }
     ]
   },
@@ -6672,7 +7022,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_97760",
-    "name": "呱樂電驢 - 空力套件- DC系列 ( 煥新Y 2025+ )",
+    "name": "呱樂電驢 - 【DC】空力套件 (煥新 Model Y 2025+)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "exterior",
@@ -6685,20 +7035,28 @@ export const ACCESSORIES = [
     "installFee": 0,
     "isPendingConfirm": false,
     "priceRange": "NT$ 20,000",
-    "image": "https://www.workband.com.tw/store_image/quackev/P1_20260729113451_5280.webp",
-    "description": "空力套件- DC系列 ( 煥新Y 2025+ )-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISC",
-    "officialUrl": "https://www.quackev.com/products/info.php?id=97760",
+    "image": "https://img.shoplineapp.com/media/image_clips/6af97180cea118fa2b89d470/original.jpg?1794732416=&owner_id=6ac4782662510e441a62f5d7",
+    "description": "Tesla Model Y 煥新版（2025+）專用【DC】空力套件：前保桿擾流、兩側側裙、後方擾流，含門市專業施工完工價。",
+    "officialUrl": "https://www.quackev.com/products/dc-nyj",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-97760",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-97760-1",
+        "title": "亮光（含安裝完工）",
+        "name": "亮光（含安裝完工）",
         "price": 20000,
         "partsPrice": 20000,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-97760"
+        "sku": "QK-97760-1"
+      },
+      {
+        "id": "QK-97760-2",
+        "title": "消光（含安裝完工）",
+        "name": "消光（含安裝完工）",
+        "price": 20000,
+        "partsPrice": 20000,
+        "installFee": 0,
+        "sku": "QK-97760-2"
       }
     ]
   },

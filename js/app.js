@@ -3,11 +3,11 @@
  * Integrates QuackEV & Jowua store catalogs, combo bundles, and LINE quotation exporter.
  */
 
-import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261118_v109';
+import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261201_v112';
 import { FitmentEngine } from './fitment.js?v=20261118_v109';
 import { Visualizer } from './visualizer.js?v=20261118_v109';
 import { ChecklistManager } from './checklist.js?v=20261118_v109';
-import { QuotationManager } from './quotation.js?v=20261118_v109';
+import { QuotationManager } from './quotation.js?v=20261201_v112';
 import { PriceSyncEngine } from './sync.js?v=20261118_v109';
 import { applyCustomOverrides } from './overrides.js?v=20261118_v109';
 
@@ -836,7 +836,7 @@ class TeslaApp {
               </div>
               <div style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 2px; color: var(--text-main);">
                 <span>配件零件淨價 (Parts Only)：</span>
-                <strong>${isPending ? '價格待確認' : `NT$ ${(item.partsPrice !== undefined ? item.partsPrice : (item.price - (item.installFee || 0))).toLocaleString()}`}</strong>
+                <strong id="modal-parts-price">${isPending ? '價格待確認' : `NT$ ${(item.partsPrice !== undefined ? item.partsPrice : (item.price - (item.installFee || 0))).toLocaleString()}`}</strong>
               </div>
               <div style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--accent-green);">
                 <span>呱樂門市專業施工工資 (Labor Fee)：</span>
@@ -909,6 +909,11 @@ class TeslaApp {
               if (subPriceEl) {
                 subPriceEl.innerHTML = `<i class="fas fa-check-circle"></i> 已含安裝費 (無額外折價)`;
                 subPriceEl.style.color = '#059669';
+              }
+              const partsPriceEl = document.getElementById('modal-parts-price');
+              if (partsPriceEl) {
+                const fee = item.installFee || 0;
+                partsPriceEl.innerText = `NT$ ${Math.max(0, newOfficialPrice - fee).toLocaleString()}`;
               }
             }
           }
