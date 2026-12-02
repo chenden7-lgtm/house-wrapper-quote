@@ -529,8 +529,34 @@ body {
 }
 
 .store-pill:hover {
-  border-color: rgba(255, 255, 255, 0.3);
-  color: var(--text-main);
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+
+.store-pill.active {
+  background: var(--orange-gradient);
+  background-color: var(--primary);
+  border: 2px solid #c2410c;
+  color: #ffffff;
+  font-weight: 800;
+  box-shadow: 0 6px 18px rgba(232, 86, 55, 0.42), 0 0 0 3px rgba(232, 86, 55, 0.18);
+  transform: translateY(-1px);
+}
+
+.store-pill.active::before {
+  content: "✓";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  font-size: 0.75rem;
+  font-weight: 900;
+  color: #ffffff;
 }
 
 .store-pill.active[data-store-id="all"] {
@@ -609,9 +635,30 @@ body {
 }
 
 .model-card.active {
-  background: linear-gradient(145deg, rgba(124, 58, 237, 0.25), rgba(168, 85, 247, 0.12));
-  border-color: var(--purple-accent);
-  box-shadow: var(--shadow-glow);
+  background: var(--orange-gradient);
+  background-color: var(--primary);
+  border: 2px solid #c2410c;
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(232, 86, 55, 0.42), 0 0 0 3px rgba(232, 86, 55, 0.18);
+  transform: translateY(-2px);
+}
+
+.model-card.active .model-name,
+.model-card.active span,
+.model-card.active div {
+  color: #ffffff !important;
+}
+
+.model-card.active::after {
+  content: "✓ 已選擇";
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+  padding: 1px 7px;
+  border-radius: 999px;
 }
 
 .model-card .model-name {
