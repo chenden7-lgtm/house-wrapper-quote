@@ -82,12 +82,18 @@
   box-sizing: border-box;
 }
 
+html {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-primary);
   color: var(--text-main);
   line-height: 1.6;
   min-height: 100vh;
+  max-width: 100%;
   overflow-x: hidden;
   transition: background-color var(--transition-normal), color var(--transition-normal);
 }
@@ -130,6 +136,9 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   background: rgba(11, 14, 20, 0.94);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -333,12 +342,13 @@ body {
 }
 
 /* Responsive Navbar Layout */
-@media (min-width: 960px) {
+@media (min-width: 1400px) {
   .navbar-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+    max-width: 100%;
   }
 
   .navbar-top-row {
@@ -352,7 +362,9 @@ body {
   .nav-tabs-bar {
     order: 2;
     margin: 0 auto;
-    overflow-x: visible;
+    min-width: 0;
+    flex-shrink: 1;
+    overflow-x: auto;
   }
 
   .navbar-actions {
@@ -360,7 +372,50 @@ body {
   }
 }
 
-@media (max-width: 959px) {
+/* Laptop / Tablet (768px - 1399px): clean 2-row header so nothing overflows horizontally */
+@media (max-width: 1399px) and (min-width: 768px) {
+  .navbar {
+    padding: 0.55rem 0 0.5rem;
+  }
+
+  .navbar-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .navbar-top-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .navbar-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    max-width: 100%;
+  }
+
+  .nav-tabs-bar {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    overflow-x: visible;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 767px) {
   .navbar {
     padding: 0.5rem 0 0.4rem;
   }
@@ -371,6 +426,8 @@ body {
     align-items: stretch;
     gap: 0.45rem;
     padding: 0 0.65rem;
+    width: 100%;
+    max-width: 100%;
   }
 
   .navbar-top-row {
@@ -378,22 +435,31 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.5rem;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .navbar-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.35rem;
+    max-width: 100%;
   }
 
   .brand-logo-img {
-    height: 28px;
+    height: 26px;
   }
 
   .brand-badge {
-    font-size: 0.68rem;
+    font-size: 0.66rem;
     padding: 2px 6px;
   }
 
   .nav-tabs-bar {
     width: 100%;
+    max-width: 100%;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: 0.4rem;
     padding: 2px 0 4px;
     overflow-x: visible;
@@ -401,6 +467,7 @@ body {
 
   .nav-tab-pill {
     width: 100%;
+    min-width: 0;
     padding: 0.45rem 0.35rem;
     font-size: 0.76rem;
     border-radius: 10px;
@@ -416,18 +483,18 @@ body {
   }
 
   .nav-btn.quote-btn {
-    padding: 0.38rem 0.75rem;
-    font-size: 0.78rem;
+    padding: 0.36rem 0.65rem;
+    font-size: 0.76rem;
   }
 
   .nav-btn.admin-btn {
-    padding: 0.38rem 0.75rem;
-    font-size: 0.78rem;
+    padding: 0.36rem 0.65rem;
+    font-size: 0.76rem;
   }
 
   .nav-btn.theme-toggle {
-    width: 32px;
-    height: 32px;
+    width: 30px;
+    height: 30px;
   }
 }
 
