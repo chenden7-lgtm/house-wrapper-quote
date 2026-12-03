@@ -611,6 +611,63 @@ body {
   font-weight: 900;
 }
 
+.model-selector-box {
+  background: linear-gradient(135deg, rgba(232, 86, 55, 0.09), rgba(255, 122, 89, 0.05));
+  border: 2px solid rgba(232, 86, 55, 0.45);
+  border-radius: var(--radius-lg);
+  padding: 1.15rem 1.25rem 1.25rem;
+  margin-top: 1.35rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 6px 20px rgba(232, 86, 55, 0.1);
+  text-align: center;
+}
+
+[data-theme="dark"] .model-selector-box {
+  background: linear-gradient(135deg, rgba(232, 86, 55, 0.16), rgba(255, 122, 89, 0.08));
+  border-color: rgba(240, 90, 54, 0.55);
+}
+
+.model-selector-header {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+  font-size: 0.98rem;
+  font-weight: 900;
+  color: var(--text-main);
+}
+
+.model-selector-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: var(--orange-gradient);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.03em;
+  box-shadow: 0 2px 8px rgba(232, 86, 55, 0.3);
+}
+
+.model-selector-box .store-pill {
+  border: 1.5px solid rgba(232, 86, 55, 0.35);
+  color: var(--text-main);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.model-selector-box .model-grid {
+  margin-bottom: 0;
+}
+
+.model-selector-box .model-card {
+  border: 1.5px solid rgba(232, 86, 55, 0.35);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
 .model-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));

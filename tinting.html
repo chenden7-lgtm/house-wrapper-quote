@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/style.css?v=20261202_v3">
+  <link rel="stylesheet" href="css/style.css?v=20261203_v4">
   
   <style>
     .tint-hero {
@@ -576,9 +576,15 @@
       </div>
 
       <!-- Vehicle Model Selection Pills -->
-      <div style="display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem;">
-        <button class="store-pill active" id="pill-m3" onclick="selectModel('m3')">🚗 Model 3 全車系</button>
-        <button class="store-pill" id="pill-my" onclick="selectModel('my')">🚙 Model Y 全車系</button>
+      <div class="model-selector-box" style="margin-bottom: 0;">
+        <div class="model-selector-header">
+          <span class="model-selector-tag"><i class="fas fa-car"></i> 請先選擇車型</span>
+          <span>切換 Model 3 / Model Y 查看對應隔熱紙完工價</span>
+        </div>
+        <div style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
+          <button class="store-pill active" id="pill-m3" onclick="selectModel('m3')">🚗 Model 3 全車系</button>
+          <button class="store-pill" id="pill-my" onclick="selectModel('my')">🚙 Model Y 全車系</button>
+        </div>
       </div>
     </section>
 

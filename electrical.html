@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="css/style.css?v=20261202_v3">
+  <link rel="stylesheet" href="css/style.css?v=20261203_v4">
   
   <style>
     .elec-hero {
@@ -114,24 +114,30 @@
     }
     .opt-btn {
       background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      color: var(--text-muted);
-      padding: 0.35rem 0.65rem;
-      border-radius: 6px;
-      font-size: 0.78rem;
-      font-weight: 600;
+      border: 1.5px solid rgba(232, 86, 55, 0.3);
+      color: var(--text-main);
+      padding: 0.4rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
       cursor: pointer;
       transition: all 0.2s;
     }
     .opt-btn:hover {
       border-color: var(--primary);
-      color: var(--text-bright);
+      color: var(--primary);
+      background: var(--bg-card-hover);
     }
     .opt-btn.active {
       background: var(--orange-gradient);
       color: #fff;
-      border-color: transparent;
-      box-shadow: 0 2px 8px rgba(232, 86, 55, 0.3);
+      border: 2px solid #c2410c;
+      font-weight: 800;
+      box-shadow: 0 3px 10px rgba(232, 86, 55, 0.35), 0 0 0 2px rgba(232, 86, 55, 0.16);
+    }
+    .opt-btn.active::before {
+      content: "✓ ";
+      font-weight: 900;
     }
     .elec-price-box {
       margin-top: 0.5rem;
@@ -274,12 +280,18 @@
       </div>
 
       <!-- Vehicle Model Filter Pills -->
-      <div style="display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem;">
-        <button class="store-pill active" onclick="filterElec('all', this)">🚗 全車型改裝 (14 項專案)</button>
-        <button class="store-pill" onclick="filterElec('m3_classic', this)">Model 3 (2017-23 舊3)</button>
-        <button class="store-pill" onclick="filterElec('m3_highland', this)">Model 3 (2024+ 新3)</button>
-        <button class="store-pill" onclick="filterElec('my_classic', this)">Model Y (2020-24 舊Y)</button>
-        <button class="store-pill" onclick="filterElec('my_juniper', this)">Model Y (2025+ 新Y)</button>
+      <div class="model-selector-box" style="margin-bottom: 0;">
+        <div class="model-selector-header">
+          <span class="model-selector-tag"><i class="fas fa-car"></i> 請先選擇車型</span>
+          <span>點選您的 Tesla 車型，自動篩選對應電系改裝項目</span>
+        </div>
+        <div style="display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap;">
+          <button class="store-pill active" onclick="filterElec('all', this)">🚗 全車型改裝 (14 項專案)</button>
+          <button class="store-pill" onclick="filterElec('m3_classic', this)">Model 3 (2017-23 舊3)</button>
+          <button class="store-pill" onclick="filterElec('m3_highland', this)">Model 3 (2024+ 新3)</button>
+          <button class="store-pill" onclick="filterElec('my_classic', this)">Model Y (2020-24 舊Y)</button>
+          <button class="store-pill" onclick="filterElec('my_juniper', this)">Model Y (2025+ 新Y)</button>
+        </div>
       </div>
     </section>
 
