@@ -3,7 +3,7 @@
  * Integrates QuackEV & Jowua store catalogs, combo bundles, and LINE quotation exporter.
  */
 
-import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261209_v114';
+import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261209_v115';
 import { FitmentEngine } from './fitment.js?v=20261118_v109';
 import { Visualizer } from './visualizer.js?v=20261118_v109';
 import { ChecklistManager } from './checklist.js?v=20261118_v109';

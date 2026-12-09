@@ -307,12 +307,12 @@ export const ACCESSORIES = [
     "fitment": [
       "all"
     ],
-    "price": 5690,
-    "originalPrice": 5690,
-    "partsPrice": 5690,
+    "price": 6300,
+    "originalPrice": 6300,
+    "partsPrice": 6300,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 5,690 - 5,990",
+    "priceRange": "NT$ 6,300 ~ NT$ 6,600",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-1tb-ssd-for-steam-dashcam_1.png?v=1782890401",
     "description": "SSD for Tesla Steam &amp; DashCam 高速儲存 1TB 10Gbps M.2 NVMe 驅動介面 支援USB3.2 Gen2，M.2 NVMe SSD，最高速度可達10Gbps。NVMe 驅動程式採用快閃技術的 SSD 設計，擁有比傳統SATA更快的性能。 SuperS",
     "officialUrl": "https://global.jowua-life.com/products/1tb-ssd-for-steam-dashcam",
@@ -322,20 +322,20 @@ export const ACCESSORIES = [
         "id": "49738419667192",
         "title": "SSD+4 Port HUB",
         "name": "SSD+4 Port HUB",
-        "price": 5990,
-        "partsPrice": 5690,
+        "price": 6600,
+        "originalPrice": 6600,
+        "partsPrice": 6600,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG26063001"
       },
       {
         "id": "50010049446136",
         "title": "SSD (不含HUB)",
         "name": "SSD (不含HUB)",
-        "price": 5690,
-        "partsPrice": 5690,
+        "price": 6300,
+        "originalPrice": 6300,
+        "partsPrice": 6300,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000601600"
       }
     ]
@@ -385,12 +385,12 @@ export const ACCESSORIES = [
       "ms_refresh",
       "mx_refresh"
     ],
-    "price": 1890,
-    "originalPrice": 1890,
-    "partsPrice": 1890,
+    "price": 1990,
+    "originalPrice": 1990,
+    "partsPrice": 1990,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,890",
+    "priceRange": "NT$ 1,990",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/u-gif7_7a08e3e1-7f92-4ddf-b0c9-e11f599da23a.gif?v=1780396605",
     "description": "此產品沒有無線（WiFi、藍牙及定位）功能 產品描述 電動式全自動開收 一鍵式電動開收傘，單手輕鬆完成，擺脫狼狽窘境！ 輕鬆捲收，一秒歸位 傘骨、傘布特選設計，順手好捲收，收納快速俐落 反向式收傘，雨滴不外漏 雨滴集中在傘面外層，不怕弄濕車內，讓雨天也優雅從容 防潑水速乾，一甩即乾 特殊奈米塗層，雨",
     "officialUrl": "https://global.jowua-life.com/products/electric-umbrella",
@@ -400,10 +400,10 @@ export const ACCESSORIES = [
         "id": "48173689995512",
         "title": "標準規格",
         "name": "標準規格",
-        "price": 1890,
-        "partsPrice": 1890,
+        "price": 1990,
+        "originalPrice": 1990,
+        "partsPrice": 1990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002000100"
       }
     ]
@@ -1370,7 +1370,7 @@ export const ACCESSORIES = [
     "partsPrice": 590,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 590 - 790",
+    "priceRange": "NT$ 590 ~ NT$ 790",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-magsafe-stand-case-iphone18-pro-max.png?v=1789398212",
     "description": "MagSafe 晶透保護殼 支援 MagSafe 磁吸配件 相容於 iPhone MagSafe 無線充電 還原輕盈裸機感 輕薄貼合手感，享受貼近iPhone的裸機之美 耐黃變、晶透絕不發黃選材 抗UV防護，不發黃的持久透明力！永久使用也能保持透亮本色 4年內泛黃，免費換新 真的變黃不要慌！經 產品",
     "officialUrl": "https://global.jowua-life.com/products/magsafe-case-iphone-17-18",
@@ -1381,9 +1381,9 @@ export const ACCESSORIES = [
         "title": "iPhone 18 Pro Max / 17 Pro Max / 磨砂支架保護殼＋掛繩夾片組",
         "name": "iPhone 18 Pro Max / 17 Pro Max / 磨砂支架保護殼＋掛繩夾片組",
         "price": 790,
-        "partsPrice": 590,
+        "originalPrice": 790,
+        "partsPrice": 790,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000807400"
       },
       {
@@ -1391,9 +1391,9 @@ export const ACCESSORIES = [
         "title": "iPhone 18 Pro Max / 17 Pro Max / 晶透保護殼",
         "name": "iPhone 18 Pro Max / 17 Pro Max / 晶透保護殼",
         "price": 590,
+        "originalPrice": 590,
         "partsPrice": 590,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000847400"
       },
       {
@@ -1401,29 +1401,19 @@ export const ACCESSORIES = [
         "title": "iPhone 18 Pro / 17 Pro / 磨砂支架保護殼＋掛繩夾片組",
         "name": "iPhone 18 Pro / 17 Pro / 磨砂支架保護殼＋掛繩夾片組",
         "price": 790,
-        "partsPrice": 590,
+        "originalPrice": 790,
+        "partsPrice": 790,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000807300"
-      },
-      {
-        "id": "46828446449912",
-        "title": "iPhone 18 Pro / 17 Pro / 晶透保護殼",
-        "name": "iPhone 18 Pro / 17 Pro / 晶透保護殼",
-        "price": 590,
-        "partsPrice": 590,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "FG000847300"
       },
       {
         "id": "46828446384376",
         "title": "iPhone Air / 晶透保護殼",
         "name": "iPhone Air / 晶透保護殼",
         "price": 590,
+        "originalPrice": 590,
         "partsPrice": 590,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000847700"
       },
       {
@@ -1431,9 +1421,9 @@ export const ACCESSORIES = [
         "title": "iPhone 17 / 磨砂支架保護殼＋掛繩夾片組",
         "name": "iPhone 17 / 磨砂支架保護殼＋掛繩夾片組",
         "price": 790,
-        "partsPrice": 590,
+        "originalPrice": 790,
+        "partsPrice": 790,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000807200"
       },
       {
@@ -1441,9 +1431,9 @@ export const ACCESSORIES = [
         "title": "iPhone 17 / 晶透保護殼",
         "name": "iPhone 17 / 晶透保護殼",
         "price": 590,
+        "originalPrice": 590,
         "partsPrice": 590,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000847200"
       }
     ]
@@ -1908,23 +1898,13 @@ export const ACCESSORIES = [
     "badge": "Jowua 原廠正品",
     "variants": [
       {
-        "id": "46701807173880",
+        "id": "46701807206648",
         "title": "高透光｜編織布料",
         "name": "高透光｜編織布料",
         "price": 2590,
+        "originalPrice": 2590,
         "partsPrice": 2590,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "FG002202302"
-      },
-      {
-        "id": "46701807206648",
-        "title": "全遮光｜黑武士布料",
-        "name": "全遮光｜黑武士布料",
-        "price": 2590,
-        "partsPrice": 2590,
-        "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002202303"
       }
     ]
@@ -2228,12 +2208,12 @@ export const ACCESSORIES = [
     "fitment": [
       "m3_highland"
     ],
-    "price": 5990,
-    "originalPrice": 5990,
-    "partsPrice": 5990,
+    "price": 6600,
+    "originalPrice": 6600,
+    "partsPrice": 6600,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 5,990",
+    "priceRange": "NT$ 6,600",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-3-Port-usb-dash-cam-hub-with-1tb-ssd-v2.png?v=1731577692",
     "description": "產品描述 專為 Tesla Model S/X/ Model 3 煥新版2024+/Model Y 煥新版 2025+/ Cybertruck手套箱設計 小巧且精心孔位設計，不佔手套箱空間。 解決 Tesla 車主數據傳輸孔缺少的煩惱 一孔擴充三孔，支援其他USB設備裝置同時連接。 升級原廠USB端",
     "officialUrl": "https://global.jowua-life.com/products/3-port-usb-dashcam-hub-1tb-nvme-ssd",
@@ -2243,10 +2223,10 @@ export const ACCESSORIES = [
         "id": "45904944529656",
         "title": "標準規格",
         "name": "標準規格",
-        "price": 5990,
-        "partsPrice": 5990,
+        "price": 6600,
+        "originalPrice": 6600,
+        "partsPrice": 6600,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000320113"
       }
     ]
@@ -2265,7 +2245,7 @@ export const ACCESSORIES = [
     "partsPrice": 990,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 990 - 2,590",
+    "priceRange": "NT$ 990 ~ NT$ 3,090",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/3jowua-3-Port-usb-dash-cam-hub-with-microSD-readers.png?v=1731577513",
     "description": "產品描述 專為Tesla Model S/X/ Model 3 煥新版2024+/Model Y 煥新版 2025+/ Cybertruck手套箱設計 小巧且精心孔位設計，不佔手套箱空間。 解決 Tesla 車主數據傳輸孔缺少的煩惱 一孔擴充三孔與讀卡器，支援記憶卡和其他USB設備裝置同時連接。升級",
     "officialUrl": "https://global.jowua-life.com/products/3-port-usb-dashcam-hub-microsd-reader",
@@ -2275,10 +2255,10 @@ export const ACCESSORIES = [
         "id": "45918989418744",
         "title": "搭配 256G 記憶卡",
         "name": "搭配 256G 記憶卡",
-        "price": 2590,
-        "partsPrice": 990,
+        "price": 3090,
+        "originalPrice": 3090,
+        "partsPrice": 3090,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG24110601"
       },
       {
@@ -2286,9 +2266,9 @@ export const ACCESSORIES = [
         "title": "單買 (不搭配記憶卡)",
         "name": "單買 (不搭配記憶卡)",
         "price": 990,
+        "originalPrice": 990,
         "partsPrice": 990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000320112"
       }
     ]
@@ -2769,7 +2749,8 @@ export const ACCESSORIES = [
         "isPendingConfirm": false,
         "sku": "BFG24061902"
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "jowua_luxgen_n7_glovebox_hook",
@@ -2822,40 +2803,30 @@ export const ACCESSORIES = [
     "partsPrice": 299,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 299 - 990",
+    "priceRange": "NT$ 299 ~ NT$ 990",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/11.gif?v=1788505038",
     "description": "MagSafe 磁吸燈 溫馨提醒：初次使用請使用無線充電盤為本產品充電並藉由充電將電池喚醒。 隨拿即亮設計 電容式觸控開關，隨手直覺拿，燈光一秒亮起，一瞬點亮您的旅程。 多段式照明調節 3段燈光調整，根據您的使用情境、環境氛圍自由切換選擇。 兼容 MagSafe 無線充電＆特斯拉車內無線充電盤 支援",
     "officialUrl": "https://global.jowua-life.com/products/portable-led-light-compatible-with-magsafe-wireless-charging",
     "badge": "Jowua 原廠正品",
     "variants": [
       {
-        "id": "50434373255416",
+        "id": "68311348674808",
         "title": "萬用 MagSafe 磁吸燈組合 (含燈牌配件組)",
         "name": "萬用 MagSafe 磁吸燈組合 (含燈牌配件組)",
         "price": 990,
-        "partsPrice": 299,
+        "originalPrice": 990,
+        "partsPrice": 990,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "BFG26082401"
-      },
-      {
-        "id": "50434373222648",
-        "title": "MagSafe 磁吸燈 (不含燈牌配件組)",
-        "name": "MagSafe 磁吸燈 (不含燈牌配件組)",
-        "price": 890,
-        "partsPrice": 299,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "FG001021001"
+        "sku": "FG005020000"
       },
       {
         "id": "50434373288184",
         "title": "燈牌配件包 (不含磁吸燈)",
         "name": "燈牌配件包 (不含磁吸燈)",
         "price": 299,
+        "originalPrice": 299,
         "partsPrice": 299,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG005021000"
       }
     ]
@@ -3533,9 +3504,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6 Square tip for Lenovo",
         "name": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6 Square tip for Lenovo",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112901"
       },
       {
@@ -3543,9 +3514,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6mm for HP",
         "name": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6mm for HP",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112902"
       },
       {
@@ -3553,9 +3524,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable -  7.9*5.6 *0.9mm for Lenovo",
         "name": "100W USB-C to Magnetic DC Cable -  7.9*5.6 *0.9mm for Lenovo",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112903"
       },
       {
@@ -3563,9 +3534,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable -  5.5*2.1mm",
         "name": "100W USB-C to Magnetic DC Cable -  5.5*2.1mm",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112904"
       },
       {
@@ -3573,9 +3544,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 5.5*2.5mm",
         "name": "100W USB-C to Magnetic DC Cable - 5.5*2.5mm",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112905"
       },
       {
@@ -3583,9 +3554,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 5.5*1.7mm for Acer",
         "name": "100W USB-C to Magnetic DC Cable - 5.5*1.7mm for Acer",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112906"
       },
       {
@@ -3593,9 +3564,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm for Lenovo",
         "name": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm for Lenovo",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112907"
       },
       {
@@ -3603,9 +3574,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm",
         "name": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112908"
       },
       {
@@ -3613,29 +3584,19 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable -  3.5*1.5mm for DELL",
         "name": "100W USB-C to Magnetic DC Cable -  3.5*1.5mm for DELL",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112909"
-      },
-      {
-        "id": "44228374462712",
-        "title": "100W USB-C to Magnetic DC Cable - 4.0*1.35mm for ASUS",
-        "name": "100W USB-C to Magnetic DC Cable - 4.0*1.35mm for ASUS",
-        "price": 690,
-        "partsPrice": 690,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "BFG23112910"
       },
       {
         "id": "44228374495480",
         "title": "100W USB-C to Magnetic DC Cable - 2.5*0.7mm for ASUS",
         "name": "100W USB-C to Magnetic DC Cable - 2.5*0.7mm for ASUS",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112911"
       },
       {
@@ -3643,9 +3604,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for HP/ ASUS",
         "name": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for HP/ ASUS",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112912"
       },
       {
@@ -3653,9 +3614,9 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for DELL",
         "name": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for DELL",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112913"
       },
       {
@@ -3663,20 +3624,10 @@ export const ACCESSORIES = [
         "title": "100W USB-C to Magnetic DC Cable - 7.4*5.0*0.6mm for DELL",
         "name": "100W USB-C to Magnetic DC Cable - 7.4*5.0*0.6mm for DELL",
         "price": 690,
+        "originalPrice": 690,
         "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG23112914"
-      },
-      {
-        "id": "44653839712504",
-        "title": "100W USB-C to Magnetic DC Cable - 3.0*1.0 mm for Acer",
-        "name": "100W USB-C to Magnetic DC Cable - 3.0*1.0 mm for Acer",
-        "price": 690,
-        "partsPrice": 690,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "BFG24022601"
       }
     ]
   },
@@ -3932,9 +3883,9 @@ export const ACCESSORIES = [
         "title": "標準規格",
         "name": "標準規格",
         "price": 2590,
+        "originalPrice": 2590,
         "partsPrice": 2590,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002202400"
       }
     ]
@@ -4065,9 +4016,9 @@ export const ACCESSORIES = [
         "title": "5 人座 / 2025+",
         "name": "5 人座 / 2025+",
         "price": 3990,
+        "originalPrice": 3990,
         "partsPrice": 3990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG004400300"
       },
       {
@@ -4075,9 +4026,9 @@ export const ACCESSORIES = [
         "title": "5 人座 / 2021-2024",
         "name": "5 人座 / 2021-2024",
         "price": 3990,
+        "originalPrice": 3990,
         "partsPrice": 3990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG001402450"
       },
       {
@@ -4085,20 +4036,10 @@ export const ACCESSORIES = [
         "title": "6/7 人座 / 2025+",
         "name": "6/7 人座 / 2025+",
         "price": 3990,
+        "originalPrice": 3990,
         "partsPrice": 3990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG25123001"
-      },
-      {
-        "id": "44904831549688",
-        "title": "6/7 人座 / 2021-2024",
-        "name": "6/7 人座 / 2021-2024",
-        "price": 3990,
-        "partsPrice": 3990,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "BFG23090701"
       }
     ]
   },
@@ -4815,7 +4756,7 @@ export const ACCESSORIES = [
     "partsPrice": 990,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 990 - 2,590",
+    "priceRange": "NT$ 990 ~ NT$ 3,090",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Jowua_3PortUSBHubwithDashCamReader_Side.png?v=1662969067",
     "description": "產品描述 Tesla 全車系手套箱專用 小巧且精心孔位設計，不佔手套箱空間。512G容量僅支援2021年後的TESLA 解決 Tesla 新車主的數據傳輸孔缺少的煩惱 一孔擴充三孔與讀卡器，支援記憶卡和其他USB設備裝置同時連接。 抗干擾 USB 3 port HiSpeed USB 抗干擾 USB",
     "officialUrl": "https://global.jowua-life.com/products/3-port-usb-hub-with-dashcam-reader",
@@ -4825,10 +4766,10 @@ export const ACCESSORIES = [
         "id": "43251453395192",
         "title": "搭配 256G 記憶卡",
         "name": "搭配 256G 記憶卡",
-        "price": 2590,
-        "partsPrice": 990,
+        "price": 3090,
+        "originalPrice": 3090,
+        "partsPrice": 3090,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "BFG22091302"
       },
       {
@@ -4836,9 +4777,9 @@ export const ACCESSORIES = [
         "title": "單買(不搭配記憶卡)",
         "name": "單買(不搭配記憶卡)",
         "price": 990,
+        "originalPrice": 990,
         "partsPrice": 990,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000360106"
       }
     ]
@@ -4925,7 +4866,7 @@ export const ACCESSORIES = [
     "partsPrice": 390,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 390 - 690",
+    "priceRange": "NT$ 390 ~ NT$ 690",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Jowua_touch-up-paint_all_2023.png?v=1672129855",
     "description": "產品描述 還原特斯拉愛車顏色 ▎車身顏色 珍珠白、純黑、夜銀、閃電銀 、低調夜幕灰、 深藍、 亮紅、烈焰紅、午夜櫻桃紅、星月銀、冰河藍、曜石黑、海軍藍 *曜石黑為兩入組，使用時請先塗上黑色漆油，待其完全乾燥後，再塗上金油漆 ▎輪匡顏色 鋁圈啞黑、鋁圈星光銀、鋁圈槍灰 、鋁圈深槍灰 、 鋁圈光子輪、隱",
     "officialUrl": "https://global.jowua-life.com/products/touch-up-paint",
@@ -4936,9 +4877,9 @@ export const ACCESSORIES = [
         "title": "車身｜珍珠白",
         "name": "車身｜珍珠白",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002110000"
       },
       {
@@ -4946,9 +4887,9 @@ export const ACCESSORIES = [
         "title": "車身｜純黑",
         "name": "車身｜純黑",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002100000"
       },
       {
@@ -4956,9 +4897,9 @@ export const ACCESSORIES = [
         "title": "車身｜夜銀",
         "name": "車身｜夜銀",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120000"
       },
       {
@@ -4966,29 +4907,19 @@ export const ACCESSORIES = [
         "title": "車身｜閃電銀",
         "name": "車身｜閃電銀",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002160001"
-      },
-      {
-        "id": "44255740002552",
-        "title": "車身｜低調夜幕灰",
-        "name": "車身｜低調夜幕灰",
-        "price": 390,
-        "partsPrice": 390,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "FG002120004"
       },
       {
         "id": "43206393102584",
         "title": "車身｜深藍",
         "name": "車身｜深藍",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002180000"
       },
       {
@@ -4996,9 +4927,9 @@ export const ACCESSORIES = [
         "title": "車身｜亮紅",
         "name": "車身｜亮紅",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002170000"
       },
       {
@@ -5006,9 +4937,9 @@ export const ACCESSORIES = [
         "title": "車身｜烈焰紅",
         "name": "車身｜烈焰紅",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002170001"
       },
       {
@@ -5016,9 +4947,9 @@ export const ACCESSORIES = [
         "title": "車身｜午夜櫻桃紅",
         "name": "車身｜午夜櫻桃紅",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002170002"
       },
       {
@@ -5026,9 +4957,9 @@ export const ACCESSORIES = [
         "title": "車身｜星月銀",
         "name": "車身｜星月銀",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002160003"
       },
       {
@@ -5036,9 +4967,9 @@ export const ACCESSORIES = [
         "title": "車身｜冰河藍",
         "name": "車身｜冰河藍",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002180001"
       },
       {
@@ -5046,9 +4977,9 @@ export const ACCESSORIES = [
         "title": "車身｜曜石黑",
         "name": "車身｜曜石黑",
         "price": 690,
-        "partsPrice": 390,
+        "originalPrice": 690,
+        "partsPrice": 690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FGM25120201"
       },
       {
@@ -5056,19 +4987,29 @@ export const ACCESSORIES = [
         "title": "車身｜海軍藍",
         "name": "車身｜海軍藍",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002180002"
+      },
+      {
+        "id": "67596087722232",
+        "title": "車身｜冰霜藍",
+        "name": "車身｜冰霜藍",
+        "price": 390,
+        "originalPrice": 390,
+        "partsPrice": 390,
+        "installFee": 0,
+        "sku": "FG002180003"
       },
       {
         "id": "43206393168120",
         "title": "鋁圈｜啞黑",
         "name": "鋁圈｜啞黑",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002100001"
       },
       {
@@ -5076,9 +5017,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜ 星光銀",
         "name": "鋁圈｜ 星光銀",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002160000"
       },
       {
@@ -5086,9 +5027,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜槍灰",
         "name": "鋁圈｜槍灰",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120001"
       },
       {
@@ -5096,9 +5037,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜深槍灰",
         "name": "鋁圈｜深槍灰",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120005"
       },
       {
@@ -5106,9 +5047,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜光子輪",
         "name": "鋁圈｜光子輪",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120003"
       },
       {
@@ -5116,9 +5057,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜隱秘灰",
         "name": "鋁圈｜隱秘灰",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120006"
       },
       {
@@ -5126,9 +5067,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜新星金屬銀",
         "name": "鋁圈｜新星金屬銀",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002160002"
       },
       {
@@ -5136,9 +5077,9 @@ export const ACCESSORIES = [
         "title": "鋁圈｜隱秘灰 2.0",
         "name": "鋁圈｜隱秘灰 2.0",
         "price": 390,
+        "originalPrice": 390,
         "partsPrice": 390,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG002120008"
       }
     ]
@@ -5260,12 +5201,12 @@ export const ACCESSORIES = [
     "fitment": [
       "all"
     ],
-    "price": 990,
-    "originalPrice": 990,
-    "partsPrice": 990,
+    "price": 1690,
+    "originalPrice": 1690,
+    "partsPrice": 1690,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 990 - 1,690",
+    "priceRange": "NT$ 1,690",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-active-cooling-universal-air-vent-car-mount-with-magsafe.png?v=1761124682",
     "description": "產品描述 製冷雙降溫系統 半導體製冷面板 ：車架面板升級製冷技術，產生冰冷感。使手機降溫，保持最佳充電效能。 靜音循環風扇 ： 車架內建靜音循環扇，將充電熱能導出，使充電過程高效順暢。 Qi2 無線充電模組 最新的無線充電標準，更快的充電速度、更高的效率。可支援iPhone與Android設備高達1",
     "officialUrl": "https://global.jowua-life.com/products/universal-air-vent-car-mount-with-magsafe",
@@ -5276,20 +5217,10 @@ export const ACCESSORIES = [
         "title": "Qi2 製冷無線充電",
         "name": "Qi2 製冷無線充電",
         "price": 1690,
-        "partsPrice": 990,
+        "originalPrice": 1690,
+        "partsPrice": 1690,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000220101"
-      },
-      {
-        "id": "45626799194360",
-        "title": "非充電（無充電、製冷功能）",
-        "name": "非充電（無充電、製冷功能）",
-        "price": 990,
-        "partsPrice": 990,
-        "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "FG000220105"
       }
     ]
   },
@@ -5490,7 +5421,8 @@ export const ACCESSORIES = [
         "isPendingConfirm": false,
         "sku": "FG001309901"
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "jowua_usb_c_to_usb_a_adapter_power_only",
@@ -5991,7 +5923,8 @@ export const ACCESSORIES = [
         "isPendingConfirm": false,
         "sku": "FG000842101"
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "jowua_center_console_tray_organizer",
@@ -6057,12 +5990,12 @@ export const ACCESSORIES = [
       "m3_2017_2020",
       "mx_refresh"
     ],
-    "price": 1690,
-    "originalPrice": 1690,
-    "partsPrice": 1690,
+    "price": 2190,
+    "originalPrice": 2190,
+    "partsPrice": 2190,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,690",
+    "priceRange": "NT$ 2,190",
     "image": "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Web_MicroSD_256GB.png?v=1683964499",
     "description": "產品描述 支援 Tesla 行車記錄 &amp; 哨兵行車模式儲存 256G： 可支援高達 1500 次哨兵模式事件儲存 低電壓設計 支援全區/靜態平均抹除演算法 支援錯誤檢查糾正(ECC)，可自動修正 1K bytes 中 7x-bits 資料錯誤 規格 尺寸： 1.1 x 1.5 x 0.1 (",
     "officialUrl": "https://global.jowua-life.com/products/microsd-memory-card-64g-128g-for-tesla",
@@ -6072,10 +6005,10 @@ export const ACCESSORIES = [
         "id": "39949553434803",
         "title": "256G",
         "name": "256G",
-        "price": 1690,
-        "partsPrice": 1690,
+        "price": 2190,
+        "originalPrice": 2190,
+        "partsPrice": 2190,
         "installFee": 0,
-        "isPendingConfirm": false,
         "sku": "FG000600400"
       }
     ]

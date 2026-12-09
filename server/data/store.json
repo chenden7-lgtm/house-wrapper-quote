@@ -775,24 +775,30 @@
       "fitment": [
         "all"
       ],
-      "price": 5690,
-      "priceRange": "NT$ 5,690 - 5,990",
-      "originalPrice": 5690,
+      "price": 6300,
+      "priceRange": "NT$ 6,300 ~ NT$ 6,600",
+      "originalPrice": 6300,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 49738419667192,
+          "title": "SSD+4 Port HUB",
           "name": "SSD+4 Port HUB",
-          "price": 5990,
-          "originalPrice": 5990,
+          "price": 6600,
+          "originalPrice": 6600,
+          "partsPrice": 6600,
+          "installFee": 0,
           "sku": "BFG26063001",
           "available": true
         },
         {
           "id": 50010049446136,
+          "title": "SSD (不含HUB)",
           "name": "SSD (不含HUB)",
-          "price": 5690,
-          "originalPrice": 5690,
+          "price": 6300,
+          "originalPrice": 6300,
+          "partsPrice": 6300,
+          "installFee": 0,
           "sku": "FG000601600",
           "available": true
         }
@@ -806,7 +812,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/2_68ce9d64-b2f3-499b-9e0b-e47a60e6d821.png?v=1755745076"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 6300
     },
     {
       "id": "jowua_100w_gan_travel_adapter",
@@ -859,16 +866,19 @@
         "ms_refresh",
         "mx_refresh"
       ],
-      "price": 1890,
-      "priceRange": "NT$ 1,890",
-      "originalPrice": 1890,
+      "price": 1990,
+      "priceRange": "NT$ 1,990",
+      "originalPrice": 1990,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 48173689995512,
+          "title": "標準規格",
           "name": "標準規格",
-          "price": 1890,
-          "originalPrice": 1890,
+          "price": 1990,
+          "originalPrice": 1990,
+          "partsPrice": 1990,
+          "installFee": 0,
           "sku": "FG002000100",
           "available": true
         }
@@ -896,7 +906,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-type-c-electric-umbrella_4.png?v=1780473832"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 1990
     },
     {
       "id": "jowua_starlink_cable_for_cybertruck_model_s_3_x_y",
@@ -2277,63 +2288,73 @@
         "m3_2017_2020"
       ],
       "price": 590,
-      "priceRange": "NT$ 590 - 790",
+      "priceRange": "NT$ 590 ~ NT$ 790",
       "originalPrice": 590,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 46828446286072,
+          "title": "iPhone 18 Pro Max / 17 Pro Max / 磨砂支架保護殼＋掛繩夾片組",
           "name": "iPhone 18 Pro Max / 17 Pro Max / 磨砂支架保護殼＋掛繩夾片組",
           "price": 790,
           "originalPrice": 790,
+          "partsPrice": 790,
+          "installFee": 0,
           "sku": "FG000807400",
           "available": true
         },
         {
           "id": 46828446318840,
+          "title": "iPhone 18 Pro Max / 17 Pro Max / 晶透保護殼",
           "name": "iPhone 18 Pro Max / 17 Pro Max / 晶透保護殼",
           "price": 590,
           "originalPrice": 590,
+          "partsPrice": 590,
+          "installFee": 0,
           "sku": "FG000847400",
           "available": true
         },
         {
           "id": 46828446417144,
+          "title": "iPhone 18 Pro / 17 Pro / 磨砂支架保護殼＋掛繩夾片組",
           "name": "iPhone 18 Pro / 17 Pro / 磨砂支架保護殼＋掛繩夾片組",
           "price": 790,
           "originalPrice": 790,
+          "partsPrice": 790,
+          "installFee": 0,
           "sku": "FG000807300",
           "available": true
         },
         {
-          "id": 46828446449912,
-          "name": "iPhone 18 Pro / 17 Pro / 晶透保護殼",
-          "price": 590,
-          "originalPrice": 590,
-          "sku": "FG000847300",
-          "available": false
-        },
-        {
           "id": 46828446384376,
+          "title": "iPhone Air / 晶透保護殼",
           "name": "iPhone Air / 晶透保護殼",
           "price": 590,
           "originalPrice": 590,
+          "partsPrice": 590,
+          "installFee": 0,
           "sku": "FG000847700",
           "available": true
         },
         {
           "id": 46828446482680,
+          "title": "iPhone 17 / 磨砂支架保護殼＋掛繩夾片組",
           "name": "iPhone 17 / 磨砂支架保護殼＋掛繩夾片組",
           "price": 790,
           "originalPrice": 790,
+          "partsPrice": 790,
+          "installFee": 0,
           "sku": "FG000807200",
           "available": true
         },
         {
           "id": 46828446515448,
+          "title": "iPhone 17 / 晶透保護殼",
           "name": "iPhone 17 / 晶透保護殼",
           "price": 590,
           "originalPrice": 590,
+          "partsPrice": 590,
+          "installFee": 0,
           "sku": "FG000847200",
           "available": true
         }
@@ -2352,7 +2373,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-magsafe-stand-case-iphone17-air_624f1017-c031-412d-ac75-2de4cb56c887.png?v=1758513437"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 590
     },
     {
       "id": "jowua_linker_of_ccs2_to_cscs1_ev_adapter",
@@ -3182,18 +3204,13 @@
       "stockStatus": "in_stock",
       "variants": [
         {
-          "id": 46701807173880,
+          "id": 46701807206648,
+          "title": "高透光｜編織布料",
           "name": "高透光｜編織布料",
           "price": 2590,
           "originalPrice": 2590,
-          "sku": "FG002202302",
-          "available": false
-        },
-        {
-          "id": 46701807206648,
-          "name": "全遮光｜黑武士布料",
-          "price": 2590,
-          "originalPrice": 2590,
+          "partsPrice": 2590,
+          "installFee": 0,
           "sku": "FG002202303",
           "available": true
         }
@@ -3235,7 +3252,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/JOWUA_2023__Model_X_Glass_Sunshade_Pouch.jpg?v=1755139944"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 2590
     },
     {
       "id": "jowua_usb_c_l_shape_cable",
@@ -3880,16 +3898,19 @@
       "fitment": [
         "m3_highland"
       ],
-      "price": 5990,
-      "priceRange": "NT$ 5,990",
-      "originalPrice": 5990,
+      "price": 6600,
+      "priceRange": "NT$ 6,600",
+      "originalPrice": 6600,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 45904944529656,
+          "title": "標準規格",
           "name": "標準規格",
-          "price": 5990,
-          "originalPrice": 5990,
+          "price": 6600,
+          "originalPrice": 6600,
+          "partsPrice": 6600,
+          "installFee": 0,
           "sku": "FG000320113",
           "available": true
         }
@@ -3911,7 +3932,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-3-Port-usb-dash-cam-hub-SSD-reader.png?v=1753435503"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 6600
     },
     {
       "id": "jowua_wireless_charging_wireless_controllers_combo_v2",
@@ -4024,23 +4046,29 @@
         "m3_highland"
       ],
       "price": 990,
-      "priceRange": "NT$ 990 - 2,590",
+      "priceRange": "NT$ 990 ~ NT$ 3,090",
       "originalPrice": 990,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 45918989418744,
+          "title": "搭配 256G 記憶卡",
           "name": "搭配 256G 記憶卡",
-          "price": 2590,
-          "originalPrice": 2590,
+          "price": 3090,
+          "originalPrice": 3090,
+          "partsPrice": 3090,
+          "installFee": 0,
           "sku": "BFG24110601",
           "available": true
         },
         {
           "id": 45918989451512,
+          "title": "單買 (不搭配記憶卡)",
           "name": "單買 (不搭配記憶卡)",
           "price": 990,
           "originalPrice": 990,
+          "partsPrice": 990,
+          "installFee": 0,
           "sku": "FG000320112",
           "available": true
         }
@@ -4064,7 +4092,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/0jowua-3-Port-usb-dash-cam-hub-with-microSD-readers.png?v=1736218785"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 990
     },
     {
       "id": "jowua_ccs2_to_nacs_dc_charging_adapter",
@@ -5193,7 +5222,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/480_InvisibleFoldawayCarMount_washable.png?v=1754385193"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "hidden": true
     },
     {
       "id": "jowua_led_center_console_combo_model_3_2024",
@@ -5514,31 +5544,29 @@
         "m3_2017_2020"
       ],
       "price": 299,
-      "priceRange": "NT$ 299 - 990",
+      "priceRange": "NT$ 299 ~ NT$ 990",
       "originalPrice": 299,
       "stockStatus": "in_stock",
       "variants": [
         {
-          "id": 50434373255416,
+          "id": 68311348674808,
+          "title": "萬用 MagSafe 磁吸燈組合 (含燈牌配件組)",
           "name": "萬用 MagSafe 磁吸燈組合 (含燈牌配件組)",
           "price": 990,
           "originalPrice": 990,
-          "sku": "BFG26082401",
-          "available": true
-        },
-        {
-          "id": 50434373222648,
-          "name": "MagSafe 磁吸燈 (不含燈牌配件組)",
-          "price": 890,
-          "originalPrice": 890,
-          "sku": "FG001021001",
+          "partsPrice": 990,
+          "installFee": 0,
+          "sku": "FG005020000",
           "available": true
         },
         {
           "id": 50434373288184,
+          "title": "燈牌配件包 (不含磁吸燈)",
           "name": "燈牌配件包 (不含磁吸燈)",
           "price": 299,
           "originalPrice": 299,
+          "partsPrice": 299,
+          "installFee": 0,
           "sku": "FG005021000",
           "available": true
         }
@@ -5581,7 +5609,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-led-magsafe-with-stencil0.png?v=1788506142"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 299
     },
     {
       "id": "jowua_130w_led_hub_reengineered_model_3_highland",
@@ -6954,122 +6983,145 @@
       "variants": [
         {
           "id": 44228374167800,
+          "title": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6 Square tip for Lenovo",
           "name": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6 Square tip for Lenovo",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112901",
           "available": true
         },
         {
           "id": 44228374200568,
+          "title": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6mm for HP",
           "name": "100W USB-C to Magnetic DC Cable -  7.4*5.0*0.6mm for HP",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112902",
           "available": true
         },
         {
           "id": 44228374233336,
+          "title": "100W USB-C to Magnetic DC Cable -  7.9*5.6 *0.9mm for Lenovo",
           "name": "100W USB-C to Magnetic DC Cable -  7.9*5.6 *0.9mm for Lenovo",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112903",
           "available": true
         },
         {
           "id": 44228374266104,
+          "title": "100W USB-C to Magnetic DC Cable -  5.5*2.1mm",
           "name": "100W USB-C to Magnetic DC Cable -  5.5*2.1mm",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112904",
           "available": true
         },
         {
           "id": 44228374298872,
+          "title": "100W USB-C to Magnetic DC Cable - 5.5*2.5mm",
           "name": "100W USB-C to Magnetic DC Cable - 5.5*2.5mm",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112905",
           "available": true
         },
         {
           "id": 44228374331640,
+          "title": "100W USB-C to Magnetic DC Cable - 5.5*1.7mm for Acer",
           "name": "100W USB-C to Magnetic DC Cable - 5.5*1.7mm for Acer",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112906",
           "available": true
         },
         {
           "id": 44228374364408,
+          "title": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm for Lenovo",
           "name": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm for Lenovo",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112907",
           "available": true
         },
         {
           "id": 44228374397176,
+          "title": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm",
           "name": "100W USB-C to Magnetic DC Cable - 4.0*1.7mm",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112908",
           "available": true
         },
         {
           "id": 44228374429944,
+          "title": "100W USB-C to Magnetic DC Cable -  3.5*1.5mm for DELL",
           "name": "100W USB-C to Magnetic DC Cable -  3.5*1.5mm for DELL",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112909",
           "available": true
         },
         {
-          "id": 44228374462712,
-          "name": "100W USB-C to Magnetic DC Cable - 4.0*1.35mm for ASUS",
-          "price": 690,
-          "originalPrice": 690,
-          "sku": "BFG23112910",
-          "available": false
-        },
-        {
           "id": 44228374495480,
+          "title": "100W USB-C to Magnetic DC Cable - 2.5*0.7mm for ASUS",
           "name": "100W USB-C to Magnetic DC Cable - 2.5*0.7mm for ASUS",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112911",
           "available": true
         },
         {
           "id": 44228374528248,
+          "title": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for HP/ ASUS",
           "name": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for HP/ ASUS",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112912",
           "available": true
         },
         {
           "id": 44228374561016,
+          "title": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for DELL",
           "name": "100W USB-C to Magnetic DC Cable - 4.5*3.0*0.6mm for DELL",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112913",
           "available": true
         },
         {
           "id": 44653818904824,
+          "title": "100W USB-C to Magnetic DC Cable - 7.4*5.0*0.6mm for DELL",
           "name": "100W USB-C to Magnetic DC Cable - 7.4*5.0*0.6mm for DELL",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "BFG23112914",
-          "available": true
-        },
-        {
-          "id": 44653839712504,
-          "name": "100W USB-C to Magnetic DC Cable - 3.0*1.0 mm for Acer",
-          "price": 690,
-          "originalPrice": 690,
-          "sku": "BFG24022601",
           "available": true
         }
       ],
@@ -7101,7 +7153,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/FG000525514DC3.01.0forAcer_1.png?v=1711606917"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 690
     },
     {
       "id": "jowua_rear_liftgate_triangular_window_sunshade_for_model_x",
@@ -7507,9 +7560,12 @@
       "variants": [
         {
           "id": 43991021027576,
+          "title": "標準規格",
           "name": "標準規格",
           "price": 2590,
           "originalPrice": 2590,
+          "partsPrice": 2590,
+          "installFee": 0,
           "sku": "FG002202400",
           "available": true
         }
@@ -7528,7 +7584,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/2_879cf178-4ec4-43fb-934f-ddde7836db6e.png?v=1696997313"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 2590
     },
     {
       "id": "jowua_led_center_console_combo_model_3_y",
@@ -7868,34 +7925,35 @@
       "variants": [
         {
           "id": 47721169125624,
+          "title": "5 人座 / 2025+",
           "name": "5 人座 / 2025+",
           "price": 3990,
           "originalPrice": 3990,
+          "partsPrice": 3990,
+          "installFee": 0,
           "sku": "FG004400300",
           "available": true
         },
         {
           "id": 43860693680376,
+          "title": "5 人座 / 2021-2024",
           "name": "5 人座 / 2021-2024",
           "price": 3990,
           "originalPrice": 3990,
+          "partsPrice": 3990,
+          "installFee": 0,
           "sku": "FG001402450",
           "available": true
         },
         {
           "id": 47721169158392,
+          "title": "6/7 人座 / 2025+",
           "name": "6/7 人座 / 2025+",
           "price": 3990,
           "originalPrice": 3990,
+          "partsPrice": 3990,
+          "installFee": 0,
           "sku": "BFG25123001",
-          "available": true
-        },
-        {
-          "id": 44904831549688,
-          "name": "6/7 人座 / 2021-2024",
-          "price": 3990,
-          "originalPrice": 3990,
-          "sku": "BFG23090701",
           "available": true
         }
       ],
@@ -7918,7 +7976,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/files/jowua-model-x-all-weather-truck-liner-6-7-seaters-2025.png?v=1767083250"
       ],
       "lastUpdated": "2026-09-23T03:52:13.659Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 3990
     },
     {
       "id": "jowua_model_x_all_weather_floor_liners",
@@ -9129,23 +9188,29 @@
         "mx_refresh"
       ],
       "price": 990,
-      "priceRange": "NT$ 990 - 2,590",
+      "priceRange": "NT$ 990 ~ NT$ 3,090",
       "originalPrice": 990,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 43251453395192,
+          "title": "搭配 256G 記憶卡",
           "name": "搭配 256G 記憶卡",
-          "price": 2590,
-          "originalPrice": 2590,
+          "price": 3090,
+          "originalPrice": 3090,
+          "partsPrice": 3090,
+          "installFee": 0,
           "sku": "BFG22091302",
           "available": true
         },
         {
           "id": 43251453362424,
+          "title": "單買(不搭配記憶卡)",
           "name": "單買(不搭配記憶卡)",
           "price": 990,
           "originalPrice": 990,
+          "partsPrice": 990,
+          "installFee": 0,
           "sku": "FG000360106",
           "available": true
         }
@@ -9161,7 +9226,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Jowua_3PortUSBHubwithDashCamReader_Bundle256G.png?v=1662969330"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 990
     },
     {
       "id": "jowua_model_3_glass_roof_sunshade",
@@ -9250,175 +9316,238 @@
         "mx_refresh"
       ],
       "price": 390,
-      "priceRange": "NT$ 390 - 690",
+      "priceRange": "NT$ 390 ~ NT$ 690",
       "originalPrice": 390,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 43206393004280,
+          "title": "車身｜珍珠白",
           "name": "車身｜珍珠白",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002110000",
           "available": true
         },
         {
           "id": 43206393069816,
+          "title": "車身｜純黑",
           "name": "車身｜純黑",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002100000",
           "available": true
         },
         {
           "id": 43206393037048,
+          "title": "車身｜夜銀",
           "name": "車身｜夜銀",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120000",
           "available": true
         },
         {
           "id": 43846342148344,
+          "title": "車身｜閃電銀",
           "name": "車身｜閃電銀",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002160001",
           "available": true
         },
         {
-          "id": 44255740002552,
-          "name": "車身｜低調夜幕灰",
-          "price": 390,
-          "originalPrice": 390,
-          "sku": "FG002120004",
-          "available": true
-        },
-        {
           "id": 43206393102584,
+          "title": "車身｜深藍",
           "name": "車身｜深藍",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002180000",
           "available": true
         },
         {
           "id": 43206393135352,
+          "title": "車身｜亮紅",
           "name": "車身｜亮紅",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002170000",
           "available": true
         },
         {
           "id": 43956767850744,
+          "title": "車身｜烈焰紅",
           "name": "車身｜烈焰紅",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002170001",
           "available": true
         },
         {
           "id": 44255740035320,
+          "title": "車身｜午夜櫻桃紅",
           "name": "車身｜午夜櫻桃紅",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002170002",
           "available": true
         },
         {
           "id": 46084383015160,
+          "title": "車身｜星月銀",
           "name": "車身｜星月銀",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002160003",
           "available": true
         },
         {
           "id": 46420465287416,
+          "title": "車身｜冰河藍",
           "name": "車身｜冰河藍",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002180001",
           "available": true
         },
         {
           "id": 47631669395704,
+          "title": "車身｜曜石黑",
           "name": "車身｜曜石黑",
           "price": 690,
           "originalPrice": 690,
+          "partsPrice": 690,
+          "installFee": 0,
           "sku": "FGM25120201",
           "available": true
         },
         {
           "id": 47976476016888,
+          "title": "車身｜海軍藍",
           "name": "車身｜海軍藍",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002180002",
           "available": true
         },
         {
+          "id": 67596087722232,
+          "title": "車身｜冰霜藍",
+          "name": "車身｜冰霜藍",
+          "price": 390,
+          "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
+          "sku": "FG002180003",
+          "available": true
+        },
+        {
           "id": 43206393168120,
+          "title": "鋁圈｜啞黑",
           "name": "鋁圈｜啞黑",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002100001",
           "available": true
         },
         {
           "id": 43206393200888,
+          "title": "鋁圈｜ 星光銀",
           "name": "鋁圈｜ 星光銀",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002160000",
           "available": true
         },
         {
           "id": 44255744655608,
+          "title": "鋁圈｜槍灰",
           "name": "鋁圈｜槍灰",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120001",
           "available": true
         },
         {
           "id": 45031249871096,
+          "title": "鋁圈｜深槍灰",
           "name": "鋁圈｜深槍灰",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120005",
           "available": true
         },
         {
           "id": 44255744688376,
+          "title": "鋁圈｜光子輪",
           "name": "鋁圈｜光子輪",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120003",
           "available": true
         },
         {
           "id": 45870597832952,
+          "title": "鋁圈｜隱秘灰",
           "name": "鋁圈｜隱秘灰",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120006",
           "available": true
         },
         {
           "id": 46181784387832,
+          "title": "鋁圈｜新星金屬銀",
           "name": "鋁圈｜新星金屬銀",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002160002",
           "available": true
         },
         {
           "id": 48153319047416,
+          "title": "鋁圈｜隱秘灰 2.0",
           "name": "鋁圈｜隱秘灰 2.0",
           "price": 390,
           "originalPrice": 390,
+          "partsPrice": 390,
+          "installFee": 0,
           "sku": "FG002120008",
           "available": true
         }
@@ -9436,7 +9565,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Jowua_touch-uppaint_tinybrush.png?v=1776678934"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 390
     },
     {
       "id": "jowua_magnetic_charging_cable_usb_c_to_usb_c",
@@ -9575,25 +9705,20 @@
       "fitment": [
         "all"
       ],
-      "price": 990,
-      "priceRange": "NT$ 990 - 1,690",
-      "originalPrice": 990,
+      "price": 1690,
+      "priceRange": "NT$ 1,690",
+      "originalPrice": 1690,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 47221246427384,
+          "title": "Qi2 製冷無線充電",
           "name": "Qi2 製冷無線充電",
           "price": 1690,
           "originalPrice": 1690,
+          "partsPrice": 1690,
+          "installFee": 0,
           "sku": "FG000220101",
-          "available": true
-        },
-        {
-          "id": 45626799194360,
-          "name": "非充電（無充電、製冷功能）",
-          "price": 990,
-          "originalPrice": 990,
-          "sku": "FG000220105",
           "available": true
         }
       ],
@@ -9619,7 +9744,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Jowua_universalairventcarmountwithMagsafe_hook.png?v=1761125751"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 1690
     },
     {
       "id": "jowua_snap_hook",
@@ -9857,7 +9983,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/RW000200045-_20220309-16.jpg?v=1656900708"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "hidden": true
     },
     {
       "id": "jowua_usb_c_to_usb_a_adapter_power_only",
@@ -10399,7 +10526,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/END05890.png?v=1624434049"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "hidden": true
     },
     {
       "id": "jowua_center_console_tray_organizer",
@@ -10500,16 +10628,19 @@
         "m3_2017_2020",
         "mx_refresh"
       ],
-      "price": 1690,
-      "priceRange": "NT$ 1,690",
-      "originalPrice": 1690,
+      "price": 2190,
+      "priceRange": "NT$ 2,190",
+      "originalPrice": 2190,
       "stockStatus": "in_stock",
       "variants": [
         {
           "id": 39949553434803,
+          "title": "256G",
           "name": "256G",
-          "price": 1690,
-          "originalPrice": 1690,
+          "price": 2190,
+          "originalPrice": 2190,
+          "partsPrice": 2190,
+          "installFee": 0,
           "sku": "FG000600400",
           "available": true
         }
@@ -10520,7 +10651,8 @@
         "https://cdn.shopify.com/s/files/1/0549/8991/4291/products/Web_MicroSD_256GB.png?v=1683964499"
       ],
       "lastUpdated": "2026-09-23T03:52:13.660Z",
-      "storeId": "jowua"
+      "storeId": "jowua",
+      "partsPrice": 2190
     },
     {
       "id": "quack_149469",
