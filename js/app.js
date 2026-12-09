@@ -7,9 +7,9 @@ import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.j
 import { FitmentEngine } from './fitment.js?v=20261118_v109';
 import { Visualizer } from './visualizer.js?v=20261118_v109';
 import { ChecklistManager } from './checklist.js?v=20261118_v109';
-import { QuotationManager } from './quotation.js?v=20261201_v112';
+import { QuotationManager } from './quotation.js?v=20261208_v113';
 import { PriceSyncEngine } from './sync.js?v=20261118_v109';
-import { applyCustomOverrides } from './overrides.js?v=20261118_v109';
+import { applyCustomOverrides } from './overrides.js?v=20261208_v113';
 
 export function getBestMatchingVariant(item, selectedModelId) {
   if (!item || !item.variants || item.variants.length === 0) return null;
@@ -121,6 +121,7 @@ class TeslaApp {
 
     try {
       applyCustomOverrides(ACCESSORIES);
+      applyCustomOverrides(BUNDLES);
       this.renderAll();
     } catch (e) {
       console.error('renderAll error:', e);
@@ -263,11 +264,13 @@ class TeslaApp {
     if (typeof window !== 'undefined') {
       window.addEventListener('customOverridesUpdated', () => {
         applyCustomOverrides(ACCESSORIES);
+        applyCustomOverrides(BUNDLES);
         this.renderAll();
       });
       window.addEventListener('storage', (e) => {
         if (e.key === 'tesla_custom_product_overrides') {
           applyCustomOverrides(ACCESSORIES);
+          applyCustomOverrides(BUNDLES);
           this.renderAll();
         }
       });
@@ -279,6 +282,10 @@ class TeslaApp {
     if (this.syncStatusText) this.syncStatusText.innerText = '⏳ 官網活動價：同步中...';
 
     const res = await this.syncEngine.syncLivePrices(ACCESSORIES);
+
+    // Always re-apply admin custom overrides after live sync so admin edits take precedence
+    applyCustomOverrides(ACCESSORIES);
+    applyCustomOverrides(BUNDLES);
 
     if (this.syncIcon) this.syncIcon.classList.remove('fa-spin');
 

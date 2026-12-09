@@ -82,18 +82,51 @@ export function applyCustomOverrides(products) {
       if (ov.badge !== undefined) p.badge = ov.badge;
       if (ov.fitment !== undefined) p.fitment = ov.fitment;
 
-      if (ov.variants && Array.isArray(p.variants)) {
-        p.variants.forEach(v => {
-          const vOv = ov.variants[v.id];
-          if (vOv) {
-            if (vOv.title !== undefined) v.title = vOv.title;
-            if (vOv.price !== undefined) v.price = vOv.price;
-            if (vOv.partsPrice !== undefined) v.partsPrice = vOv.partsPrice;
-            if (vOv.installFee !== undefined) v.installFee = vOv.installFee;
-            if (vOv.isPendingConfirm !== undefined) v.isPendingConfirm = vOv.isPendingConfirm;
-            if (vOv.priceRange !== undefined) v.priceRange = vOv.priceRange;
+      if (Array.isArray(p.variants) && p.variants.length > 0) {
+        if (p.variants.length === 1) {
+          const v = p.variants[0];
+          const vKey = String(v.id || v.sku || 'v-0');
+          const vOv = ov.variants ? (ov.variants[v.id] || ov.variants[v.sku] || ov.variants[vKey] || Object.values(ov.variants)[0]) : null;
+          if (vOv && vOv.title !== undefined) v.title = vOv.title;
+          if (ov.price !== undefined) {
+            v.price = ov.price;
+          } else if (vOv && vOv.price !== undefined) {
+            v.price = vOv.price;
           }
-        });
+          if (ov.partsPrice !== undefined) {
+            v.partsPrice = ov.partsPrice;
+          } else if (vOv && vOv.partsPrice !== undefined) {
+            v.partsPrice = vOv.partsPrice;
+          }
+          if (ov.installFee !== undefined) {
+            v.installFee = ov.installFee;
+          } else if (vOv && vOv.installFee !== undefined) {
+            v.installFee = vOv.installFee;
+          }
+          if (ov.isPendingConfirm !== undefined) {
+            v.isPendingConfirm = ov.isPendingConfirm;
+          } else if (vOv && vOv.isPendingConfirm !== undefined) {
+            v.isPendingConfirm = vOv.isPendingConfirm;
+          }
+          if (ov.priceRange !== undefined) {
+            v.priceRange = ov.priceRange;
+          } else if (vOv && vOv.priceRange !== undefined) {
+            v.priceRange = vOv.priceRange;
+          }
+        } else if (ov.variants) {
+          p.variants.forEach((v, idx) => {
+            const vKey = String(v.id || v.sku || ('v-' + idx));
+            const vOv = ov.variants[v.id] || ov.variants[v.sku] || ov.variants[vKey];
+            if (vOv) {
+              if (vOv.title !== undefined) v.title = vOv.title;
+              if (vOv.price !== undefined) v.price = vOv.price;
+              if (vOv.partsPrice !== undefined) v.partsPrice = vOv.partsPrice;
+              if (vOv.installFee !== undefined) v.installFee = vOv.installFee;
+              if (vOv.isPendingConfirm !== undefined) v.isPendingConfirm = vOv.isPendingConfirm;
+              if (vOv.priceRange !== undefined) v.priceRange = vOv.priceRange;
+            }
+          });
+        }
       }
       p.isCustomOverridden = true;
     }

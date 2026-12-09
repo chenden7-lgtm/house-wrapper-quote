@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261203_v4">
+  <link rel="stylesheet" href="css/style.css?v=20261202_v3">
   <style>
     .admin-grid {
       display: grid;
@@ -427,7 +427,7 @@
       removeCustomOverride,
       clearAllCustomOverrides,
       applyCustomOverrides
-    } from './js/overrides.js?v=20261118_v109';
+    } from './js/overrides.js?v=20261208_v113';
 
     let allMasterProducts = [];
     let currentModelCounts = {};
@@ -938,6 +938,7 @@
         variantsWrapper.style.display = 'block';
         variantsCount.innerText = item.variants.length;
         variantsList.innerHTML = item.variants.map((v, vIdx) => {
+          const vKey = String(v.id || v.sku || ('v-' + vIdx));
           const vPending = !!(v.isPendingConfirm || v.price === 0 || !v.price || v.priceRange === '價格待確認');
           const vPrice = v.price || 0;
           const vInstall = v.installFee || 0;
@@ -947,22 +948,22 @@
             '<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">' +
               '<div style="font-weight: 700; font-size: 0.88rem; color: var(--text-bright);">' + (v.title || v.name || ('規格 ' + (vIdx + 1))) + '</div>' +
               '<label style="display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; color: #fbbf24; cursor: pointer; font-weight: 600;">' +
-                '<input type="checkbox" class="modal-variant-pending" data-variant-id="' + v.id + '" ' + (vPending ? 'checked' : '') + ' style="cursor: pointer; accent-color: #f59e0b;">' +
+                '<input type="checkbox" class="modal-variant-pending" data-variant-id="' + vKey + '" ' + (vPending ? 'checked' : '') + ' style="cursor: pointer; accent-color: #f59e0b;">' +
                 '標註待確認' +
               '</label>' +
             '</div>' +
             '<div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px;">' +
               '<div>' +
                 '<span style="display: block; font-size: 0.72rem; color: var(--text-dim); margin-bottom: 2px;">完工總價 (NT$)</span>' +
-                '<input type="number" class="modal-variant-price filter-input" data-variant-id="' + v.id + '" value="' + vPrice + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.88rem; font-weight: 700; color: var(--primary);">' +
+                '<input type="number" class="modal-variant-price filter-input" data-variant-id="' + vKey + '" value="' + vPrice + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.88rem; font-weight: 700; color: var(--primary);">' +
               '</div>' +
               '<div>' +
                 '<span style="display: block; font-size: 0.72rem; color: var(--text-dim); margin-bottom: 2px;">零件價 Parts (NT$)</span>' +
-                '<input type="number" class="modal-variant-parts filter-input" data-variant-id="' + v.id + '" value="' + vParts + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.85rem;">' +
+                '<input type="number" class="modal-variant-parts filter-input" data-variant-id="' + vKey + '" value="' + vParts + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.85rem;">' +
               '</div>' +
               '<div>' +
                 '<span style="display: block; font-size: 0.72rem; color: var(--text-dim); margin-bottom: 2px;">工資 Labor (NT$)</span>' +
-                '<input type="number" class="modal-variant-install filter-input" data-variant-id="' + v.id + '" value="' + vInstall + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.85rem;">' +
+                '<input type="number" class="modal-variant-install filter-input" data-variant-id="' + vKey + '" value="' + vInstall + '" min="0" step="50" style="width: 100%; padding: 4px 8px; font-size: 0.85rem;">' +
               '</div>' +
             '</div>' +
           '</div>';
@@ -1031,18 +1032,21 @@
 
       if (item.variants && item.variants.length > 0) {
         const variantsMap = {};
-        item.variants.forEach(v => {
-          const pInput = document.querySelector('.modal-variant-price[data-variant-id="' + v.id + '"]');
-          const partsInput = document.querySelector('.modal-variant-parts[data-variant-id="' + v.id + '"]');
-          const instInput = document.querySelector('.modal-variant-install[data-variant-id="' + v.id + '"]');
-          const pendInput = document.querySelector('.modal-variant-pending[data-variant-id="' + v.id + '"]');
+        item.variants.forEach((v, vIdx) => {
+          const vKey = String(v.id || v.sku || ('v-' + vIdx));
+          const pInput = document.querySelector('.modal-variant-price[data-variant-id="' + vKey + '"]');
+          const partsInput = document.querySelector('.modal-variant-parts[data-variant-id="' + vKey + '"]');
+          const instInput = document.querySelector('.modal-variant-install[data-variant-id="' + vKey + '"]');
+          const pendInput = document.querySelector('.modal-variant-pending[data-variant-id="' + vKey + '"]');
 
-          const vPending = pendInput ? pendInput.checked : false;
-          const vPrice = pInput ? (Number(pInput.value) || 0) : (v.price || 0);
-          const vParts = partsInput ? (Number(partsInput.value) || 0) : (v.partsPrice || 0);
-          const vInst = instInput ? (Number(instInput.value) || 0) : (v.installFee || 0);
+          // For single-variant products, always keep variant synced with top-level price
+          const isSingle = item.variants.length === 1;
+          const vPending = isSingle ? isPendingConfirm : (pendInput ? pendInput.checked : false);
+          const vPrice = isSingle ? totalPrice : (pInput ? (Number(pInput.value) || 0) : (v.price || 0));
+          const vParts = isSingle ? partsPrice : (partsInput ? (Number(partsInput.value) || 0) : (v.partsPrice || 0));
+          const vInst = isSingle ? installFee : (instInput ? (Number(instInput.value) || 0) : (v.installFee || 0));
 
-          variantsMap[v.id] = {
+          variantsMap[vKey] = {
             title: v.title || v.name,
             price: vPrice,
             partsPrice: vParts,
@@ -1148,23 +1152,49 @@
       '</tr>').join('');
     }
 
+    function syncSingleVariantInputs(total, parts, inst, pending) {
+      const priceInputs = document.querySelectorAll('#modalVariantsList .modal-variant-price');
+      if (priceInputs.length === 1) {
+        priceInputs[0].value = total;
+        const partsIn = document.querySelector('#modalVariantsList .modal-variant-parts');
+        const instIn = document.querySelector('#modalVariantsList .modal-variant-install');
+        const pendIn = document.querySelector('#modalVariantsList .modal-variant-pending');
+        if (partsIn) partsIn.value = parts;
+        if (instIn) instIn.value = inst;
+        if (pendIn && pending !== undefined) pendIn.checked = pending;
+      }
+    }
+
+    // Auto-sync when top-level total price is edited directly
+    document.getElementById('modalTotalPrice').addEventListener('input', () => {
+      const total = Number(document.getElementById('modalTotalPrice').value) || 0;
+      const inst = Number(document.getElementById('modalInstallFee').value) || 0;
+      const parts = Math.max(0, total - inst);
+      document.getElementById('modalPartsPrice').value = parts;
+      const pendCb = document.getElementById('modalIsPendingCheckbox');
+      if (total > 0 && pendCb.checked) pendCb.checked = false;
+      syncSingleVariantInputs(total, parts, inst, pendCb.checked);
+    });
+
     // Auto-sum on parts/labor input change in modal
     document.getElementById('modalPartsPrice').addEventListener('input', () => {
       const parts = Number(document.getElementById('modalPartsPrice').value) || 0;
       const inst = Number(document.getElementById('modalInstallFee').value) || 0;
-      document.getElementById('modalTotalPrice').value = parts + inst;
-      if (parts + inst > 0 && document.getElementById('modalIsPendingCheckbox').checked) {
-        document.getElementById('modalIsPendingCheckbox').checked = false;
-      }
+      const total = parts + inst;
+      document.getElementById('modalTotalPrice').value = total;
+      const pendCb = document.getElementById('modalIsPendingCheckbox');
+      if (total > 0 && pendCb.checked) pendCb.checked = false;
+      syncSingleVariantInputs(total, parts, inst, pendCb.checked);
     });
 
     document.getElementById('modalInstallFee').addEventListener('input', () => {
       const parts = Number(document.getElementById('modalPartsPrice').value) || 0;
       const inst = Number(document.getElementById('modalInstallFee').value) || 0;
-      document.getElementById('modalTotalPrice').value = parts + inst;
-      if (parts + inst > 0 && document.getElementById('modalIsPendingCheckbox').checked) {
-        document.getElementById('modalIsPendingCheckbox').checked = false;
-      }
+      const total = parts + inst;
+      document.getElementById('modalTotalPrice').value = total;
+      const pendCb = document.getElementById('modalIsPendingCheckbox');
+      if (total > 0 && pendCb.checked) pendCb.checked = false;
+      syncSingleVariantInputs(total, parts, inst, pendCb.checked);
     });
 
     // Fitment input listeners

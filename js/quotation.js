@@ -4,7 +4,7 @@
  */
 
 import { ACCESSORIES, BUNDLES, TESLA_MODELS } from './data.js?v=20261201_v112';
-import { applyCustomOverrides } from './overrides.js?v=20261118_v109';
+import { applyCustomOverrides } from './overrides.js?v=20261208_v113';
 
 export class QuotationManager {
   constructor(storageKey = 'quoteCart') {
@@ -137,6 +137,7 @@ export class QuotationManager {
 
   getItemDetails() {
     applyCustomOverrides(ACCESSORIES);
+    applyCustomOverrides(BUNDLES);
     return this.quoteItems.map(q => {
       if (q.type === 'electrical') {
         return {
