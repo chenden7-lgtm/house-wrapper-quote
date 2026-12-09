@@ -3,7 +3,7 @@
  * Integrates QuackEV & Jowua store catalogs, combo bundles, and LINE quotation exporter.
  */
 
-import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261201_v112';
+import { TESLA_MODELS, STORES, CATEGORIES, ACCESSORIES, BUNDLES } from './data.js?v=20261209_v114';
 import { FitmentEngine } from './fitment.js?v=20261118_v109';
 import { Visualizer } from './visualizer.js?v=20261118_v109';
 import { ChecklistManager } from './checklist.js?v=20261118_v109';
@@ -474,13 +474,13 @@ class TeslaApp {
       if (item.brand === 'Jowua' || item.storeId === 'jowua' || (item.id && item.id.includes('jowua'))) {
         return `https://global.jowua-life.com/products/${item.handle}`;
       } else {
-        return `https://www.quackev.com/products/info.php?id=${item.handle}`;
+        return `https://www.quackev.com/products/${item.handle}`;
       }
     }
 
     if (item.id && item.id.startsWith('quack_')) {
-      const pid = item.id.replace('quack_', '');
-      return `https://www.quackev.com/products/info.php?id=${pid}`;
+      const kw = (item.name || '').replace(/^呱樂電驢\s*-\s*/, '').replace(/[（(][^）)]*[）)]/g, '').trim();
+      return kw ? `https://www.quackev.com/products?query=${encodeURIComponent(kw)}` : 'https://www.quackev.com/products';
     }
 
     if (item.id && item.id.startsWith('jowua_')) {
