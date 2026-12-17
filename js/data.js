@@ -6789,7 +6789,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_7529",
-    "name": "呱樂電驢 - HALOBLK 黑洛 車用香薰盒",
+    "name": "呱樂電驢 - HALOBLK 黑洛 車用香薰盒 / 香薰石膏",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -6799,28 +6799,91 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 1200,
-    "originalPrice": 1200,
-    "partsPrice": 1200,
+    "price": 1900,
+    "originalPrice": 1900,
+    "partsPrice": 1900,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,200",
+    "priceRange": "NT$ 700 ~ NT$ 1,900",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177469519311.webp",
     "description": "HALOBLK 黑洛 車用香薰盒-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOUNT 限時優",
     "officialUrl": "https://www.quackev.com/products/aroma-plaster",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-7529",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 1200,
-        "partsPrice": 1200,
+        "id": "QK-7529-1",
+        "title": "香薰盒+2入香薰膏 / A-星塵玫瑰",
+        "name": "香薰盒+2入香薰膏 / A-星塵玫瑰",
+        "price": 1900,
+        "partsPrice": 1900,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-7529"
+        "sku": "QK-7529-1"
+      },
+      {
+        "id": "QK-7529-2",
+        "title": "香薰盒+2入香薰膏 / B-星際旅行者",
+        "name": "香薰盒+2入香薰膏 / B-星際旅行者",
+        "price": 1900,
+        "partsPrice": 1900,
+        "installFee": 0,
+        "sku": "QK-7529-2"
+      },
+      {
+        "id": "QK-7529-3",
+        "title": "香薰盒+2入香薰膏 / C-銀河茶舍",
+        "name": "香薰盒+2入香薰膏 / C-銀河茶舍",
+        "price": 1900,
+        "partsPrice": 1900,
+        "installFee": 0,
+        "sku": "QK-7529-3"
+      },
+      {
+        "id": "QK-7529-4",
+        "title": "香薰盒+2入香薰膏 / D-極光之息",
+        "name": "香薰盒+2入香薰膏 / D-極光之息",
+        "price": 1900,
+        "partsPrice": 1900,
+        "installFee": 0,
+        "sku": "QK-7529-4"
+      },
+      {
+        "id": "QK-7529-5",
+        "title": "補充香薰石膏(2入) / A-星塵玫瑰",
+        "name": "補充香薰石膏(2入) / A-星塵玫瑰",
+        "price": 700,
+        "partsPrice": 700,
+        "installFee": 0,
+        "sku": "QK-7529-5"
+      },
+      {
+        "id": "QK-7529-6",
+        "title": "補充香薰石膏(2入) / B-星際旅行者",
+        "name": "補充香薰石膏(2入) / B-星際旅行者",
+        "price": 700,
+        "partsPrice": 700,
+        "installFee": 0,
+        "sku": "QK-7529-6"
+      },
+      {
+        "id": "QK-7529-7",
+        "title": "補充香薰石膏(2入) / C-銀河茶舍",
+        "name": "補充香薰石膏(2入) / C-銀河茶舍",
+        "price": 700,
+        "partsPrice": 700,
+        "installFee": 0,
+        "sku": "QK-7529-7"
+      },
+      {
+        "id": "QK-7529-8",
+        "title": "補充香薰石膏(2入) / D-極光之息",
+        "name": "補充香薰石膏(2入) / D-極光之息",
+        "price": 700,
+        "partsPrice": 700,
+        "installFee": 0,
+        "sku": "QK-7529-8"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_7527",
@@ -6859,11 +6922,14 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_45838",
-    "name": "呱樂電驢 - HALOBLK 黑洛 真碳纖維尾翼（煥新Y 2025+）",
+    "name": "呱樂電驢 - 鴨尾尾翼（ABS / 真碳纖維 / 黑洛真乾碳）",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "exterior",
     "fitment": [
+      "m3_highland",
+      "m3_2021_2023",
+      "my_classic",
       "my_juniper"
     ],
     "price": 9000,
@@ -6871,23 +6937,230 @@ export const ACCESSORIES = [
     "partsPrice": 8800,
     "installFee": 200,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 8,800",
+    "priceRange": "NT$ 1,700 ~ NT$ 9,000",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177398527180.webp",
     "description": "HALOBLK 黑洛 真碳纖維尾翼（煥新Y 2025+）-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 ",
     "officialUrl": "https://www.quackev.com/products/tail-wing",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-45838",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-45838-1",
+        "title": "Model Y (2025+煥新版) / 黑洛真乾碳 / 亮光",
+        "name": "Model Y (2025+煥新版) / 黑洛真乾碳 / 亮光",
         "price": 9000,
         "partsPrice": 8800,
         "installFee": 200,
-        "isPendingConfirm": false,
-        "sku": "QK-45838"
+        "sku": "QK-45838-1"
+      },
+      {
+        "id": "QK-45838-2",
+        "title": "Model Y (2025+煥新版) / 黑洛真乾碳 / 消光",
+        "name": "Model Y (2025+煥新版) / 黑洛真乾碳 / 消光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-2"
+      },
+      {
+        "id": "QK-45838-3",
+        "title": "Model Y (2025+煥新版) / 真碳纖維 / 亮光",
+        "name": "Model Y (2025+煥新版) / 真碳纖維 / 亮光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-3"
+      },
+      {
+        "id": "QK-45838-4",
+        "title": "Model Y (2025+煥新版) / 真碳纖維 / 消光",
+        "name": "Model Y (2025+煥新版) / 真碳纖維 / 消光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-4"
+      },
+      {
+        "id": "QK-45838-5",
+        "title": "Model Y (2025+煥新版) / ABS塑膠轉印 / 亮光",
+        "name": "Model Y (2025+煥新版) / ABS塑膠轉印 / 亮光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-5"
+      },
+      {
+        "id": "QK-45838-6",
+        "title": "Model Y (2025+煥新版) / ABS塑膠轉印 / 消光",
+        "name": "Model Y (2025+煥新版) / ABS塑膠轉印 / 消光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-6"
+      },
+      {
+        "id": "QK-45838-7",
+        "title": "Model 3 (2024+煥新版) / 黑洛真乾碳 / 亮光",
+        "name": "Model 3 (2024+煥新版) / 黑洛真乾碳 / 亮光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-7"
+      },
+      {
+        "id": "QK-45838-8",
+        "title": "Model 3 (2024+煥新版) / 黑洛真乾碳 / 消光",
+        "name": "Model 3 (2024+煥新版) / 黑洛真乾碳 / 消光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-8"
+      },
+      {
+        "id": "QK-45838-9",
+        "title": "Model 3 (2024+煥新版) / 真碳纖維 / 亮光",
+        "name": "Model 3 (2024+煥新版) / 真碳纖維 / 亮光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-9"
+      },
+      {
+        "id": "QK-45838-10",
+        "title": "Model 3 (2024+煥新版) / 真碳纖維 / 消光",
+        "name": "Model 3 (2024+煥新版) / 真碳纖維 / 消光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-10"
+      },
+      {
+        "id": "QK-45838-11",
+        "title": "Model 3 (2024+煥新版) / ABS塑膠轉印 / 亮光",
+        "name": "Model 3 (2024+煥新版) / ABS塑膠轉印 / 亮光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-11"
+      },
+      {
+        "id": "QK-45838-12",
+        "title": "Model 3 (2024+煥新版) / ABS塑膠轉印 / 消光",
+        "name": "Model 3 (2024+煥新版) / ABS塑膠轉印 / 消光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-12"
+      },
+      {
+        "id": "QK-45838-13",
+        "title": "Model Y (~2024 舊版) / 黑洛真乾碳 / 亮光",
+        "name": "Model Y (~2024 舊版) / 黑洛真乾碳 / 亮光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-13"
+      },
+      {
+        "id": "QK-45838-14",
+        "title": "Model Y (~2024 舊版) / 黑洛真乾碳 / 消光",
+        "name": "Model Y (~2024 舊版) / 黑洛真乾碳 / 消光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-14"
+      },
+      {
+        "id": "QK-45838-15",
+        "title": "Model Y (~2024 舊版) / 真碳纖維 / 亮光",
+        "name": "Model Y (~2024 舊版) / 真碳纖維 / 亮光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-15"
+      },
+      {
+        "id": "QK-45838-16",
+        "title": "Model Y (~2024 舊版) / 真碳纖維 / 消光",
+        "name": "Model Y (~2024 舊版) / 真碳纖維 / 消光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-16"
+      },
+      {
+        "id": "QK-45838-17",
+        "title": "Model Y (~2024 舊版) / ABS塑膠轉印 / 亮光",
+        "name": "Model Y (~2024 舊版) / ABS塑膠轉印 / 亮光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-17"
+      },
+      {
+        "id": "QK-45838-18",
+        "title": "Model Y (~2024 舊版) / ABS塑膠轉印 / 消光",
+        "name": "Model Y (~2024 舊版) / ABS塑膠轉印 / 消光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-18"
+      },
+      {
+        "id": "QK-45838-19",
+        "title": "Model 3 (~2023 舊版) / 黑洛真乾碳 / 亮光",
+        "name": "Model 3 (~2023 舊版) / 黑洛真乾碳 / 亮光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-19"
+      },
+      {
+        "id": "QK-45838-20",
+        "title": "Model 3 (~2023 舊版) / 黑洛真乾碳 / 消光",
+        "name": "Model 3 (~2023 舊版) / 黑洛真乾碳 / 消光",
+        "price": 9000,
+        "partsPrice": 8800,
+        "installFee": 200,
+        "sku": "QK-45838-20"
+      },
+      {
+        "id": "QK-45838-21",
+        "title": "Model 3 (~2023 舊版) / 真碳纖維 / 亮光",
+        "name": "Model 3 (~2023 舊版) / 真碳纖維 / 亮光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-21"
+      },
+      {
+        "id": "QK-45838-22",
+        "title": "Model 3 (~2023 舊版) / 真碳纖維 / 消光",
+        "name": "Model 3 (~2023 舊版) / 真碳纖維 / 消光",
+        "price": 4700,
+        "partsPrice": 4500,
+        "installFee": 200,
+        "sku": "QK-45838-22"
+      },
+      {
+        "id": "QK-45838-23",
+        "title": "Model 3 (~2023 舊版) / ABS塑膠轉印 / 亮光",
+        "name": "Model 3 (~2023 舊版) / ABS塑膠轉印 / 亮光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-23"
+      },
+      {
+        "id": "QK-45838-24",
+        "title": "Model 3 (~2023 舊版) / ABS塑膠轉印 / 消光",
+        "name": "Model 3 (~2023 舊版) / ABS塑膠轉印 / 消光",
+        "price": 1700,
+        "partsPrice": 1500,
+        "installFee": 200,
+        "sku": "QK-45838-24"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_127954",
@@ -7161,35 +7434,62 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_31761",
-    "name": "呱樂電驢 - 擋泥板( 煥新版 Model 3/Y、舊Y）",
+    "name": "呱樂電驢 - 擋泥板 (Model 3 / Model Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "exterior",
     "fitment": [
       "my_classic"
     ],
-    "price": 400,
-    "originalPrice": 400,
+    "price": 350,
+    "originalPrice": 350,
     "partsPrice": 300,
-    "installFee": 100,
+    "installFee": 50,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 300",
+    "priceRange": "NT$ 350",
     "image": "https://www.workband.com.tw/store_image/quackev/P1176835623242.webp",
     "description": "擋泥板( 煥新版 Model 3/Y、舊Y）-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOU",
     "officialUrl": "https://www.quackev.com/products/mudflap",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-31761",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 400,
+        "id": "QK-31761-1",
+        "title": "Model Y / 前輪",
+        "name": "Model Y / 前輪",
+        "price": 350,
         "partsPrice": 300,
-        "installFee": 100,
-        "isPendingConfirm": false,
-        "sku": "QK-31761"
+        "installFee": 50,
+        "sku": "QK-31761-1"
+      },
+      {
+        "id": "QK-31761-2",
+        "title": "Model Y / 後輪",
+        "name": "Model Y / 後輪",
+        "price": 350,
+        "partsPrice": 300,
+        "installFee": 50,
+        "sku": "QK-31761-2"
+      },
+      {
+        "id": "QK-31761-3",
+        "title": "Model 3 / 前輪",
+        "name": "Model 3 / 前輪",
+        "price": 350,
+        "partsPrice": 300,
+        "installFee": 50,
+        "sku": "QK-31761-3"
+      },
+      {
+        "id": "QK-31761-4",
+        "title": "Model 3 / 後輪",
+        "name": "Model 3 / 後輪",
+        "price": 350,
+        "partsPrice": 300,
+        "installFee": 50,
+        "sku": "QK-31761-4"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_7538",
@@ -7298,7 +7598,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_7509",
-    "name": "呱樂電驢 - 前廂進氣防蟲網 (Medel 3 /Medel Y版本皆有)",
+    "name": "呱樂電驢 - 前廂進氣防蟲網 (Model 3 / Model Y版本皆有)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -7308,28 +7608,55 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 400,
-    "originalPrice": 400,
-    "partsPrice": 400,
+    "price": 500,
+    "originalPrice": 500,
+    "partsPrice": 500,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 400",
+    "priceRange": "NT$ 400 ~ NT$ 500",
     "image": "https://www.workband.com.tw/store_image/quackev/P1176913564558.webp",
     "description": "前廂進氣防蟲網 (Medel 3 /Medel Y版本皆有)-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優",
     "officialUrl": "https://www.quackev.com/products/air-intake-protective",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-7509",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-7509-1",
+        "title": "Model Y (2025+煥新版)",
+        "name": "Model Y (2025+煥新版)",
+        "price": 500,
+        "partsPrice": 500,
+        "installFee": 0,
+        "sku": "QK-7509-1"
+      },
+      {
+        "id": "QK-7509-2",
+        "title": "Model Y (~2024 舊版)",
+        "name": "Model Y (~2024 舊版)",
+        "price": 500,
+        "partsPrice": 500,
+        "installFee": 0,
+        "sku": "QK-7509-2"
+      },
+      {
+        "id": "QK-7509-3",
+        "title": "Model 3 (2024+煥新版)",
+        "name": "Model 3 (2024+煥新版)",
         "price": 400,
         "partsPrice": 400,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-7509"
+        "sku": "QK-7509-3"
+      },
+      {
+        "id": "QK-7509-4",
+        "title": "Model 3 (~2023 舊版)",
+        "name": "Model 3 (~2023 舊版)",
+        "price": 400,
+        "partsPrice": 400,
+        "installFee": 0,
+        "sku": "QK-7509-4"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_7508",
@@ -7438,7 +7765,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_7577",
-    "name": "呱樂電驢 - 中控收納盒 ( 舊 Model 3/Y )",
+    "name": "呱樂電驢 - 中控置物盒 (新/舊 Model 3/Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -7448,28 +7775,64 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 300,
-    "originalPrice": 300,
-    "partsPrice": 300,
+    "price": 450,
+    "originalPrice": 450,
+    "partsPrice": 450,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 300",
+    "priceRange": "NT$ 450 ~ NT$ 600",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177650043339.webp",
     "description": "中控收納盒 ( 舊 Model 3/Y )-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOUN",
     "officialUrl": "https://www.quackev.com/products/center-console-organizer",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-7577",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 300,
-        "partsPrice": 300,
+        "id": "QK-7577-1",
+        "title": "Model 3/Y (舊版) / 呱樂基本款 / 前(中控台)",
+        "name": "Model 3/Y (舊版) / 呱樂基本款 / 前(中控台)",
+        "price": 450,
+        "partsPrice": 450,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-7577"
+        "sku": "QK-7577-1"
+      },
+      {
+        "id": "QK-7577-2",
+        "title": "Model 3/Y (煥新版) / 呱樂基本款 / 前(中控台)",
+        "name": "Model 3/Y (煥新版) / 呱樂基本款 / 前(中控台)",
+        "price": 450,
+        "partsPrice": 450,
+        "installFee": 0,
+        "sku": "QK-7577-2"
+      },
+      {
+        "id": "QK-7577-3",
+        "title": "Model 3/Y (煥新版) / 呱樂基本款 / 後(扶手下)",
+        "name": "Model 3/Y (煥新版) / 呱樂基本款 / 後(扶手下)",
+        "price": 450,
+        "partsPrice": 450,
+        "installFee": 0,
+        "sku": "QK-7577-3"
+      },
+      {
+        "id": "QK-7577-4",
+        "title": "Model 3/Y (煥新版) / 黑洛精品款 / 前(中控台)",
+        "name": "Model 3/Y (煥新版) / 黑洛精品款 / 前(中控台)",
+        "price": 600,
+        "partsPrice": 600,
+        "installFee": 0,
+        "sku": "QK-7577-4"
+      },
+      {
+        "id": "QK-7577-5",
+        "title": "Model 3/Y (煥新版) / 黑洛精品款 / 後(扶手下)",
+        "name": "Model 3/Y (煥新版) / 黑洛精品款 / 後(扶手下)",
+        "price": 600,
+        "partsPrice": 600,
+        "installFee": 0,
+        "sku": "QK-7577-5"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_114539",
@@ -7543,7 +7906,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_101751",
-    "name": "呱樂電驢 - 全車遮陽簾( Model 3/Y各型號 )",
+    "name": "呱樂電驢 - 全車遮陽簾 (Model 3/Y 各型號)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -7553,28 +7916,37 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 600,
-    "originalPrice": 600,
-    "partsPrice": 600,
+    "price": 2000,
+    "originalPrice": 2000,
+    "partsPrice": 2000,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 500",
+    "priceRange": "NT$ 2,000",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177804060860.webp",
     "description": "全車遮陽簾( Model 3/Y各型號 ) -呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOU",
     "officialUrl": "https://www.quackev.com/products/full-car-sunshade",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-101751",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 600,
-        "partsPrice": 600,
+        "id": "QK-101751-1",
+        "title": "Model Y",
+        "name": "Model Y",
+        "price": 2000,
+        "partsPrice": 2000,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-101751"
+        "sku": "QK-101751-1"
+      },
+      {
+        "id": "QK-101751-2",
+        "title": "Model 3",
+        "name": "Model 3",
+        "price": 2000,
+        "partsPrice": 2000,
+        "installFee": 0,
+        "sku": "QK-101751-2"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_7567",
@@ -7613,7 +7985,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_7550",
-    "name": "呱樂電驢 - 螢幕保護貼 ( Model 3/Y各型號 )",
+    "name": "呱樂電驢 - 螢幕保護貼 (Model 3/Y 各型號)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "electronics",
@@ -7625,88 +7997,122 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 0,
-    "originalPrice": 0,
-    "partsPrice": 0,
+    "price": 600,
+    "originalPrice": 600,
+    "partsPrice": 450,
     "installFee": 150,
-    "isPendingConfirm": true,
-    "priceRange": "價格待確認",
+    "isPendingConfirm": false,
+    "priceRange": "NT$ 450 ~ NT$ 1,000",
     "image": "https://www.workband.com.tw/store_image/quackev/P1_20260531111024_1283.webp",
     "description": "呱樂電驢官方正品特斯拉專用螢幕保護貼，提供高清版與四效合一（防眩光抗指紋）款式，支援舊款 Model 3/Y、煥新版前後螢幕雙貼組與 16 吋專用規格。含門市專業無損施工貼合服務（工資 $150）。",
     "officialUrl": "https://www.quackev.com/products/screen-protector",
     "badge": "呱樂・價格待確認",
     "variants": [
       {
-        "id": "QK-7550-OLD-HD",
-        "title": "Model 3/Y (舊版 2017-2024) / 高清版",
-        "name": "Model 3/Y (舊版 2017-2024) / 高清版",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-1",
+        "title": "Model Y (2025+煥新版) / 16吋 / 亮面-玻璃貼",
+        "name": "Model Y (2025+煥新版) / 16吋 / 亮面-玻璃貼",
+        "price": 600,
+        "partsPrice": 450,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-OLD-HD"
+        "sku": "QK-7550-1"
       },
       {
-        "id": "QK-7550-OLD-4IN1",
-        "title": "Model 3/Y (舊版 2017-2024) / 四效合一 (防眩抗指紋)",
-        "name": "Model 3/Y (舊版 2017-2024) / 四效合一 (防眩抗指紋)",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-2",
+        "title": "Model Y (2025+煥新版) / 16吋 / 霧面-玻璃貼",
+        "name": "Model Y (2025+煥新版) / 16吋 / 霧面-玻璃貼",
+        "price": 600,
+        "partsPrice": 450,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-OLD-4IN1"
+        "sku": "QK-7550-2"
       },
       {
-        "id": "QK-7550-HL-HD",
-        "title": "Model 3/Y (煥新版 2024+) 前+後雙螢幕組 / 高清版",
-        "name": "Model 3/Y (煥新版 2024+) 前+後雙螢幕組 / 高清版",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-3",
+        "title": "Model Y (2025+煥新版) / 16吋 / 霧面-四效合一",
+        "name": "Model Y (2025+煥新版) / 16吋 / 霧面-四效合一",
+        "price": 1000,
+        "partsPrice": 850,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-HL-HD"
+        "sku": "QK-7550-3"
       },
       {
-        "id": "QK-7550-HL-4IN1",
-        "title": "Model 3/Y (煥新版 2024+) 前+後雙螢幕組 / 四效合一 (防眩抗指紋)",
-        "name": "Model 3/Y (煥新版 2024+) 前+後雙螢幕組 / 四效合一 (防眩抗指紋)",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-4",
+        "title": "Model Y (2025+煥新版) / 15吋 / 亮面-玻璃貼",
+        "name": "Model Y (2025+煥新版) / 15吋 / 亮面-玻璃貼",
+        "price": 600,
+        "partsPrice": 450,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-HL-4IN1"
+        "sku": "QK-7550-4"
       },
       {
-        "id": "QK-7550-JUN-16-HD",
-        "title": "Model Y (煥新版 2025+) 16吋螢幕 / 高清版",
-        "name": "Model Y (煥新版 2025+) 16吋螢幕 / 高清版",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-5",
+        "title": "Model Y (2025+煥新版) / 15吋 / 霧面-四效合一",
+        "name": "Model Y (2025+煥新版) / 15吋 / 霧面-四效合一",
+        "price": 1000,
+        "partsPrice": 850,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-JUN-16-HD"
+        "sku": "QK-7550-5"
       },
       {
-        "id": "QK-7550-JUN-16-4IN1",
-        "title": "Model Y (煥新版 2025+) 16吋螢幕 / 四效合一 (防眩抗指紋)",
-        "name": "Model Y (煥新版 2025+) 16吋螢幕 / 四效合一 (防眩抗指紋)",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7550-6",
+        "title": "Model 3 (2024+煥新版) / 15吋 / 亮面-玻璃貼",
+        "name": "Model 3 (2024+煥新版) / 15吋 / 亮面-玻璃貼",
+        "price": 600,
+        "partsPrice": 450,
         "installFee": 150,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7550-JUN-16-4IN1"
+        "sku": "QK-7550-6"
+      },
+      {
+        "id": "QK-7550-7",
+        "title": "Model 3 (2024+煥新版) / 15吋 / 霧面-四效合一",
+        "name": "Model 3 (2024+煥新版) / 15吋 / 霧面-四效合一",
+        "price": 1000,
+        "partsPrice": 850,
+        "installFee": 150,
+        "sku": "QK-7550-7"
+      },
+      {
+        "id": "QK-7550-8",
+        "title": "Model Y (~2024 舊版) / 15吋 / 亮面-玻璃貼",
+        "name": "Model Y (~2024 舊版) / 15吋 / 亮面-玻璃貼",
+        "price": 450,
+        "partsPrice": 300,
+        "installFee": 150,
+        "sku": "QK-7550-8"
+      },
+      {
+        "id": "QK-7550-9",
+        "title": "Model Y (~2024 舊版) / 15吋 / 霧面-四效合一",
+        "name": "Model Y (~2024 舊版) / 15吋 / 霧面-四效合一",
+        "price": 850,
+        "partsPrice": 700,
+        "installFee": 150,
+        "sku": "QK-7550-9"
+      },
+      {
+        "id": "QK-7550-10",
+        "title": "Model 3 (~2023 舊版) / 15吋 / 亮面-玻璃貼",
+        "name": "Model 3 (~2023 舊版) / 15吋 / 亮面-玻璃貼",
+        "price": 450,
+        "partsPrice": 300,
+        "installFee": 150,
+        "sku": "QK-7550-10"
+      },
+      {
+        "id": "QK-7550-11",
+        "title": "Model 3 (~2023 舊版) / 15吋 / 霧面-四效合一",
+        "name": "Model 3 (~2023 舊版) / 15吋 / 霧面-四效合一",
+        "price": 850,
+        "partsPrice": 700,
+        "installFee": 150,
+        "sku": "QK-7550-11"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_19134",
-    "name": "呱樂電驢 - 前後門檻四件套( 煥新版 Model 3/Y)",
+    "name": "呱樂電驢 - 門檻護條四件套 (煥新版 Model 3/Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -7727,17 +8133,26 @@ export const ACCESSORIES = [
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-19134",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-19134-1",
+        "title": "Model Y (2025+煥新版)",
+        "name": "Model Y (2025+煥新版)",
+        "price": 2400,
+        "partsPrice": 2000,
         "installFee": 400,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-19134"
+        "sku": "QK-19134-1"
+      },
+      {
+        "id": "QK-19134-2",
+        "title": "Model 3 (2024+煥新版)",
+        "name": "Model 3 (2024+煥新版)",
+        "price": 2400,
+        "partsPrice": 2000,
+        "installFee": 400,
+        "sku": "QK-19134-2"
       }
-    ]
+    ],
+    "hidden": false,
+    "priceRange": "NT$ 2,400"
   },
   {
     "id": "quack_7536",
@@ -8151,39 +8566,58 @@ export const ACCESSORIES = [
         "isPendingConfirm": false,
         "sku": "QK-7579"
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "id": "quack_62912",
-    "name": "呱樂電驢 - 後廂置物盒+蓋子( 煥新版 Model 3/Y、舊Y）",
+    "name": "呱樂電驢 - 後廂防水置物盒+蓋子 (煥新版 Model 3/Y、舊Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
     "fitment": [
       "my_classic"
     ],
-    "price": 1250,
-    "originalPrice": 1250,
-    "partsPrice": 1200,
+    "price": 1450,
+    "originalPrice": 1450,
+    "partsPrice": 1400,
     "installFee": 50,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,200",
+    "priceRange": "NT$ 1,250 ~ NT$ 1,450",
     "image": "https://www.workband.com.tw/store_image/quackev/P3176913461654.webp",
     "description": "後廂置物盒+蓋子( 煥新版 Model 3/Y、舊Y）-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 D",
     "officialUrl": "https://www.quackev.com/products/trunk-storage-bins",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-62912",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-62912-1",
+        "title": "Model Y (2025+煥新版)",
+        "name": "Model Y (2025+煥新版)",
+        "price": 1450,
+        "partsPrice": 1400,
+        "installFee": 50,
+        "sku": "QK-62912-1"
+      },
+      {
+        "id": "QK-62912-2",
+        "title": "Model Y (~2024 舊版)",
+        "name": "Model Y (~2024 舊版)",
+        "price": 1450,
+        "partsPrice": 1400,
+        "installFee": 50,
+        "sku": "QK-62912-2"
+      },
+      {
+        "id": "QK-62912-3",
+        "title": "Model 3 (2024+煥新版)",
+        "name": "Model 3 (2024+煥新版)",
         "price": 1250,
         "partsPrice": 1200,
         "installFee": 50,
-        "isPendingConfirm": false,
-        "sku": "QK-62912"
+        "sku": "QK-62912-3"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_31760",
@@ -8251,36 +8685,54 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_7572",
-    "name": "呱樂電驢 - 後廂開口防刮底座( 煥新版 Model 3 2024+ )",
+    "name": "呱樂電驢 - 尾門開口護板 / 後廂開口防刮底座 (煥新版 Model 3/Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
     "fitment": [
-      "m3_highland"
+      "m3_highland",
+      "my_juniper"
     ],
-    "price": 0,
-    "originalPrice": 0,
-    "partsPrice": 0,
+    "price": 950,
+    "originalPrice": 950,
+    "partsPrice": 900,
     "installFee": 50,
-    "isPendingConfirm": true,
-    "priceRange": "價格待確認",
+    "isPendingConfirm": false,
+    "priceRange": "NT$ 950 ~ NT$ 2,000",
     "image": "https://www.workband.com.tw/store_image/quackev/P1_20260610124710_6431.webp",
     "description": "後廂開口防刮底座( 煥新版 Model 3 2024+ )-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠",
     "officialUrl": "https://www.quackev.com/products/trunk-sill-guard",
     "badge": "呱樂・價格待確認",
     "variants": [
       {
-        "id": "QK-7572",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 0,
-        "partsPrice": 0,
+        "id": "QK-7572-1",
+        "title": "Model 3 (2024+煥新版) / 底座",
+        "name": "Model 3 (2024+煥新版) / 底座",
+        "price": 950,
+        "partsPrice": 900,
         "installFee": 50,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-7572"
+        "sku": "QK-7572-1"
+      },
+      {
+        "id": "QK-7572-2",
+        "title": "Model 3 (2024+煥新版) / 四件套(含上下及左右)",
+        "name": "Model 3 (2024+煥新版) / 四件套(含上下及左右)",
+        "price": 2000,
+        "partsPrice": 1800,
+        "installFee": 200,
+        "sku": "QK-7572-2"
+      },
+      {
+        "id": "QK-7572-3",
+        "title": "Model Y (2025+煥新版) / 底座",
+        "name": "Model Y (2025+煥新版) / 底座",
+        "price": 950,
+        "partsPrice": 900,
+        "installFee": 50,
+        "sku": "QK-7572-3"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_7507",
@@ -9485,36 +9937,35 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_130374",
-    "name": "呱樂電驢 - 19吋輪框節能蓋-【P2款】( Model Y 2025+)",
+    "name": "呱樂電驢 - 19吋輪框節能蓋-【P2款】(Model Y 2025+)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
     "fitment": [
       "my_juniper"
     ],
-    "price": 0,
-    "originalPrice": 0,
-    "partsPrice": 0,
-    "installFee": 0,
-    "isPendingConfirm": true,
-    "priceRange": "價格待確認",
+    "price": 3900,
+    "originalPrice": 3900,
+    "partsPrice": 3600,
+    "installFee": 300,
+    "isPendingConfirm": false,
+    "priceRange": "NT$ 3,900",
     "image": "https://www.workband.com.tw/store_image/quackev/P1_20260909142955_4470.webp",
     "description": "19吋輪框節能蓋-【P2款】( Model Y 2025+)-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優",
     "officialUrl": "https://www.quackev.com/products/wheel-cover",
     "badge": "呱樂・價格待確認",
     "variants": [
       {
-        "id": "QK-130374",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 0,
-        "partsPrice": 0,
-        "installFee": 0,
-        "isPendingConfirm": true,
-        "priceRange": "價格待確認",
-        "sku": "QK-130374"
+        "id": "QK-130374-1",
+        "title": "Model Y (2025+煥新版) / 19吋節能蓋 (一套4個)",
+        "name": "Model Y (2025+煥新版) / 19吋節能蓋 (一套4個)",
+        "price": 3900,
+        "partsPrice": 3600,
+        "installFee": 300,
+        "sku": "QK-130374-1"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_130372",
@@ -11310,7 +11761,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_36204",
-    "name": "呱樂電驢 - 電動遮陽簾( 新/舊 Model Y )",
+    "name": "呱樂電驢 - 電動遮陽簾 (新/舊 Model Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -11320,28 +11771,64 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 13000,
-    "originalPrice": 13000,
-    "partsPrice": 13000,
+    "price": 14000,
+    "originalPrice": 14000,
+    "partsPrice": 14000,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 13,000",
+    "priceRange": "NT$ 13,000 ~ NT$ 24,000",
     "image": "https://www.workband.com.tw/store_image/quackev/P2_20260524153733_9494.webp",
     "description": "電動遮陽簾( 新/舊 Model Y )-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOUNT",
     "officialUrl": "https://www.quackev.com/products/electric-sunshade",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-36204",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-36204-1",
+        "title": "Model Y (2025+煥新版) / 原車灰 / 按鍵款（含安裝完工）",
+        "name": "Model Y (2025+煥新版) / 原車灰 / 按鍵款（含安裝完工）",
+        "price": 14000,
+        "partsPrice": 14000,
+        "installFee": 0,
+        "sku": "QK-36204-1"
+      },
+      {
+        "id": "QK-36204-2",
+        "title": "Model Y (2025+煥新版) / 黑色 / 按鍵款（含安裝完工）",
+        "name": "Model Y (2025+煥新版) / 黑色 / 按鍵款（含安裝完工）",
+        "price": 14000,
+        "partsPrice": 14000,
+        "installFee": 0,
+        "sku": "QK-36204-2"
+      },
+      {
+        "id": "QK-36204-3",
+        "title": "Model Y (2025+煥新版) / 黑色 / 聲控款(兩側氣氛燈)（含安裝完工）",
+        "name": "Model Y (2025+煥新版) / 黑色 / 聲控款(兩側氣氛燈)（含安裝完工）",
+        "price": 16000,
+        "partsPrice": 16000,
+        "installFee": 0,
+        "sku": "QK-36204-3"
+      },
+      {
+        "id": "QK-36204-4",
+        "title": "Model Y (2025+煥新版) / 黑色 / 聲控款(星空頂)（含安裝完工）",
+        "name": "Model Y (2025+煥新版) / 黑色 / 聲控款(星空頂)（含安裝完工）",
+        "price": 24000,
+        "partsPrice": 24000,
+        "installFee": 0,
+        "sku": "QK-36204-4"
+      },
+      {
+        "id": "QK-36204-5",
+        "title": "Model Y (~2024 舊版) / 原車灰 / 按鍵款（含安裝完工）",
+        "name": "Model Y (~2024 舊版) / 原車灰 / 按鍵款（含安裝完工）",
         "price": 13000,
         "partsPrice": 13000,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-36204"
+        "sku": "QK-36204-5"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_36203",
@@ -11635,28 +12122,28 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 1400,
-    "originalPrice": 1400,
-    "partsPrice": 1400,
+    "price": 1500,
+    "originalPrice": 1500,
+    "partsPrice": 1500,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,400",
+    "priceRange": "NT$ 1,500",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177736405457.webp",
     "description": "TEMAI 多功能車用桌板-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠 DISCOUNT 限時優惠 最",
     "officialUrl": "https://www.quackev.com/products/car-table",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-100613",
-        "title": "標準完工版",
-        "name": "標準完工版",
-        "price": 1400,
-        "partsPrice": 1400,
+        "id": "QK-100613-1",
+        "title": "標準版",
+        "name": "標準版",
+        "price": 1500,
+        "partsPrice": 1500,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-100613"
+        "sku": "QK-100613-1"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_100558",
@@ -11695,7 +12182,7 @@ export const ACCESSORIES = [
   },
   {
     "id": "quack_100323",
-    "name": "呱樂電驢 - TEMAI 車用記憶棉床墊 / 頭枕 ( 煥新 3/Y )",
+    "name": "呱樂電驢 - TEMAI 車用記憶棉床墊 / 頭枕 (煥新 3/Y)",
     "brand": "QuackEV",
     "storeId": "quackev",
     "category": "interior",
@@ -11705,28 +12192,46 @@ export const ACCESSORIES = [
       "my_classic",
       "my_juniper"
     ],
-    "price": 1100,
-    "originalPrice": 1100,
-    "partsPrice": 1100,
+    "price": 5890,
+    "originalPrice": 5890,
+    "partsPrice": 5890,
     "installFee": 0,
     "isPendingConfirm": false,
-    "priceRange": "NT$ 1,100",
+    "priceRange": "NT$ 1,100 ~ NT$ 7,500",
     "image": "https://www.workband.com.tw/store_image/quackev/P1177708734397.webp",
     "description": "TEMAI 車用記憶棉床墊 / 頭枕 ( 煥新 3/Y )-呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 呱樂電驢工坊-特斯拉改裝,特斯拉周邊配件,特斯拉一站式改裝,台南特斯拉改裝,仁德區特斯拉改裝 購物車 0 匯款通知 呱樂起源 ABOUT 限時優惠",
     "officialUrl": "https://www.quackev.com/products/tm-mattress",
     "badge": "呱樂門市完工",
     "variants": [
       {
-        "id": "QK-100323",
-        "title": "標準完工版",
-        "name": "標準完工版",
+        "id": "QK-100323-1",
+        "title": "記憶棉床墊",
+        "name": "記憶棉床墊",
+        "price": 5890,
+        "partsPrice": 5890,
+        "installFee": 0,
+        "sku": "QK-100323-1"
+      },
+      {
+        "id": "QK-100323-2",
+        "title": "涼感雙面頭枕",
+        "name": "涼感雙面頭枕",
         "price": 1100,
         "partsPrice": 1100,
         "installFee": 0,
-        "isPendingConfirm": false,
-        "sku": "QK-100323"
+        "sku": "QK-100323-2"
+      },
+      {
+        "id": "QK-100323-3",
+        "title": "優惠組合(床墊*1+頭枕*2)",
+        "name": "優惠組合(床墊*1+頭枕*2)",
+        "price": 7500,
+        "partsPrice": 7500,
+        "installFee": 0,
+        "sku": "QK-100323-3"
       }
-    ]
+    ],
+    "hidden": false
   },
   {
     "id": "quack_99892",
